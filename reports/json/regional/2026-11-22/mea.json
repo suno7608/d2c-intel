@@ -1,0 +1,159 @@
+{
+  "region": "mea",
+  "region_name_ko": "중동·아프리카",
+  "region_name_en": "Middle East & Africa",
+  "countries": [
+    "SA",
+    "EG"
+  ],
+  "total_records": 33,
+  "country_breakdown": {
+    "SA": 33
+  },
+  "product_breakdown": {
+    "TV": 6,
+    "Refrigerator": 7,
+    "Washing Machine": 15,
+    "Monitor": 3,
+    "LG gram": 2
+  },
+  "brand_breakdown": {
+    "Hisense": 6,
+    "TCL": 1,
+    "LG": 15,
+    "Haier": 7,
+    "Samsung": 1,
+    "Midea": 3
+  },
+  "pillar_breakdown": {
+    "Chinese Brand Threat Tracking": 19,
+    "Competitive Price & Positioning": 10,
+    "Retail Channel Promotions": 3,
+    "Consumer Sentiment": 1
+  },
+  "chinese_brand_total": 17,
+  "lg_total": 15,
+  "country_data": {
+    "SA": {
+      "total": 33,
+      "products": {
+        "TV": 6,
+        "Refrigerator": 7,
+        "Washing Machine": 15,
+        "Monitor": 3,
+        "LG gram": 2
+      },
+      "brands": {
+        "Hisense": 6,
+        "TCL": 1,
+        "LG": 15,
+        "Haier": 7,
+        "Samsung": 1,
+        "Midea": 3
+      },
+      "chinese_count": 17,
+      "top_signals": [
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "You don't need to spend big for a great TV — Best Buy's early Black Friday deals feature Hisense Mini-LED TVs for under $300 | TechRadar",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/televisions/you-dont-need-to-spend-big-for-a-great-tv-best-buys-early-black-friday-deals-feature-hisense-mini-led-tvs-for-under-usd300",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "This Superb 65-Inch Hisense TV Is $150 Off for Black Friday - CNET",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/deals/65-inch-hisense-tv-black-friday-deal/",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "98\" Hisense QD5 Series Hi-QLED 4K UHD Smart Fire TV (2026 Model) - 2026-11-18",
+          "source": "slickdeals.net",
+          "source_url": "https://slickdeals.net/f/20338530-hisense-98-class-qd5-hi-qled-series-4k-uhd-smart-fire-tv-2026-799-99",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Competitive Price & Positioning",
+          "value": "LG Washers and Dryers - Best Buy",
+          "source": "bestbuy.com",
+          "source_url": "https://www.bestbuy.com/site/lg-appliances/lg-washers-dryers/pcmcat134800050005.c?id=pcmcat134800050005",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "Washing Machine",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Lave-linge Connecté HOOVER HLP 610BL10UH-47 - 10 kg, Induction, 1600 trs/min, Classe A -35%, Connecté, Vapeur, Blanc",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/lave-linge-connecte-hoover-hlp-610bl10uh-47-10-kg-induction-1600-trsmin-classe-a-35-connecte-vapeur-blanc-3460102",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Haier Fridge Price - Best Buy",
+          "source": "bestbuy.com",
+          "source_url": "https://www.bestbuy.com/site/shop/haier-fridge-price",
+          "confidence": "high"
+        },
+        {
+          "brand": "Midea",
+          "product": "Washing Machine",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Amazon.com: MIDEA - Washers & Dryers / Laundry Appliances: Appliances",
+          "source": "amazon.com",
+          "source_url": "https://www.amazon.com/Washers-Dryers-MIDEA-Laundry-Appliances/s?rh=n%3A2383576011%2Cp_4%3AMIDEA",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Best Black Friday TV Deals on Tested Picks, up to $3,000 Off - Business Insider",
+          "source": "businessinsider.com",
+          "source_url": "https://www.businessinsider.com/guides/deals/early-black-friday-tv-deals-2026-11-4",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense 65\" Mini LED 4K TV with a 144Hz refresh rate is 52% cheaper with this early Black Friday deal - PC Guide",
+          "source": "pcguide.com",
+          "source_url": "https://www.pcguide.com/deals/hisense-65-mini-led-4k-tv-with-a-144hz-refresh-rate-is-52-cheaper-with-this-early-black-friday-deal/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Best Hisense deal: Save $1,002 on the Hisense 85-inch U6 Pro Series Mini‑LED ULED 4K TV | Mashable",
+          "source": "mashable.com",
+          "source_url": "https://mashable.com/tech/nov-12-hisense-u6-pro-series-tv-early-black-friday-deal",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "EG": {
+      "total": 0,
+      "products": {},
+      "brands": {},
+      "chinese_count": 0,
+      "top_signals": []
+    }
+  },
+  "date_key": "2026-11-22",
+  "period_start": "2026-11-15",
+  "period_end": "2026-11-21"
+}

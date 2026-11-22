@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-22",
+  "total_records": 1064,
+  "countries_count": 14,
+  "countries": {
+    "US": 148,
+    "DE": 132,
+    "BR": 118,
+    "FR": 103,
+    "IT": 98,
+    "ES": 91,
+    "TR": 79,
+    "UK": 69,
+    "TW": 66,
+    "AU": 57,
+    "SA": 33,
+    "MX": 32,
+    "CA": 24,
+    "CL": 14
+  },
+  "products": {
+    "TV": 307,
+    "Washing Machine": 280,
+    "Refrigerator": 278,
+    "Monitor": 139,
+    "LG gram": 60
+  },
+  "brands": {
+    "LG": 657,
+    "Haier": 89,
+    "Hisense": 83,
+    "Midea": 83,
+    "Samsung": 73,
+    "TCL": 70,
+    "Xiaomi": 7,
+    "Bosch": 1,
+    "Electrolux": 1
+  },
+  "pillars": {
+    "Chinese Brand Threat Tracking": 432,
+    "Retail Channel Promotions": 349,
+    "Consumer Sentiment": 160,
+    "Competitive Price & Positioning": 123
+  },
+  "confidence": {
+    "medium": 982,
+    "high": 82
+  },
+  "tv_ratio_pct": 28.9,
+  "chinese_brand_total": 325,
+  "chinese_by_country": {
+    "DE": 39,
+    "FR": 39,
+    "BR": 36,
+    "IT": 34,
+    "US": 30,
+    "UK": 30,
+    "AU": 27,
+    "TR": 19,
+    "SA": 17,
+    "ES": 16,
+    "CA": 14,
+    "TW": 12,
+    "MX": 8,
+    "CL": 4
+  },
+  "chinese_by_product": {
+    "TV": 151,
+    "Washing Machine": 88,
+    "Refrigerator": 86
+  },
+  "chinese_countries_count": 14,
+  "consumer_negative_count": 9,
+  "lg_promo_count": 389,
+  "low_confidence_pct": 0.0
+}

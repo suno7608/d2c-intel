@@ -1,0 +1,608 @@
+{
+  "region": "eur",
+  "region_name_ko": "유럽",
+  "region_name_en": "Europe",
+  "countries": [
+    "UK",
+    "DE",
+    "FR",
+    "IT",
+    "ES"
+  ],
+  "total_records": 493,
+  "country_breakdown": {
+    "UK": 69,
+    "DE": 132,
+    "FR": 103,
+    "IT": 98,
+    "ES": 91
+  },
+  "product_breakdown": {
+    "TV": 150,
+    "Refrigerator": 121,
+    "Washing Machine": 123,
+    "Monitor": 72,
+    "LG gram": 27
+  },
+  "brand_breakdown": {
+    "LG": 277,
+    "TCL": 35,
+    "Hisense": 40,
+    "Haier": 49,
+    "Samsung": 52,
+    "Xiaomi": 5,
+    "Midea": 34,
+    "Electrolux": 1
+  },
+  "pillar_breakdown": {
+    "Chinese Brand Threat Tracking": 212,
+    "Retail Channel Promotions": 187,
+    "Competitive Price & Positioning": 51,
+    "Consumer Sentiment": 43
+  },
+  "chinese_brand_total": 158,
+  "lg_total": 277,
+  "country_data": {
+    "UK": {
+      "total": 69,
+      "products": {
+        "TV": 23,
+        "Refrigerator": 14,
+        "Washing Machine": 20,
+        "Monitor": 9,
+        "LG gram": 3
+      },
+      "brands": {
+        "LG": 39,
+        "TCL": 8,
+        "Haier": 9,
+        "Midea": 9,
+        "Hisense": 4
+      },
+      "chinese_count": 30,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "LG OLED55C65LA 55 Inch OLED 4K Ultra HD Smart TV - Includes 5 year warranty | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/lg-c6-oled55c65la-55-inch-5040535",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG OLED77G54LW 77\" OLED Smart Television, 4K Ultra HD, Silver, E Rated - 5 Year Warranty with BLC | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/lg-oled77g54lw-77-oled-smart-television-4k-ultra-hd-silver-e-rated-5-year-warranty-with-blc-5042784",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 75QNED70B6A 75 Inch QNED 4K Ultra HD Smart TV at checkout | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/lg-75qned70b6a-75-inch-qned-4k-ultra-hd-smart-tv-5036218",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 65P8L-UK 65 Inch Mini LED TV - 5 Year Warranty | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/tcl-65p8l-uk-65-inch-mini-led-tv-5-year-warranty-5040351",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 8KG 8kg Heat Pump Tumble Dryer Series 2, White RHX1008NWK - members price with sign up code | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/lg-8kg-8kg-heat-pump-tumble-dryer-series-2-white-rhx1008nwk-5040480",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Monitor",
+          "pillar": "Retail Channel Promotions",
+          "value": "Act fast! Get LG's giant 5K2K monitor for just $1,399 | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/computing/monitors/act-fast-get-lgs-giant-5k2k-monitor-for-just-usd1-399",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 65\" 65P6L-UK 4K UHD HDR Google TV with Dolby Vision & Dolby Atmos | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/tcl-65-65p6l-uk-4k-uhd-hdr-google-tv-with-dolby-vision-dolby-atmos-5040976",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense A6S 55\" 4K HDR Smart TV with Freely, Dolby Vision (55A6STUK) | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/hisense-a6s-55-4k-hdr-smart-tv-with-freely-dolby-vision-55a6stuk-5039366",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense 50 Inch 50E5STUK Smart Full HD QLED Freely TV | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/hisense-50-inch-50e5stuk-smart-full-hd-qled-freely-tv-5040051",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense A6S 65\" 4K HDR Smart TV with Freely, Dolby Vision (65A6STUK) | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/hisense-a6s-65-4k-hdr-smart-tv-with-freely-dolby-vision-65a6stuk-5041025",
+          "confidence": "high"
+        }
+      ]
+    },
+    "DE": {
+      "total": 132,
+      "products": {
+        "TV": 38,
+        "Refrigerator": 32,
+        "Washing Machine": 32,
+        "Monitor": 23,
+        "LG gram": 7
+      },
+      "brands": {
+        "LG": 83,
+        "Hisense": 10,
+        "TCL": 9,
+        "Samsung": 9,
+        "Haier": 11,
+        "Midea": 9,
+        "Xiaomi": 1
+      },
+      "chinese_count": 39,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG OLED 77 G68LW - Ratingen | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/lg-oled-77-g68lw-2878543",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "[827,60€ eff.] Hisense 85\" E8S miniLED QLED Fernseher (264 Dimmingzonen, 144Hz, 400-600cd/m², 5.000:1) + 3% Cashback",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/hisense-85-e8s-miniled-qled-fernseher-264-dimmingzonen-144hz-400-600cdm2-50001-3-cashback-96894eur-effektiv-2856797",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense 98 Zoll TV für 1169 euro 98E7Q | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/hisense-98-zoll-tv-fur-98e7q-2878192",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "[587,04€ eff.] [Amazon] TCL 65\" Q6C QD Mini-LED TV (242 Dimmmingzonen, 120/144 Hz, 1.000 Nits) + 4fach Payback | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/58704eur-eff-amazon-tcl-65-q6c-qd-mini-led-tv-242-dimmmingzonen-120144-hz-1000-nits-4fach-payback-2878245",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG GSGV81PYLL Side by Side Kühlschrank (Klasse E, 635 L, Instaview, Gefrierfach, Eis-, Crushed Ice- Wasserspender) | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/lg-gsgv81pyll-side-by-side-kuhlschrank-klasse-e-635-l-instaview-gefrierfach-eis-crushed-ice-wasserspender-2875533",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Haier FD 70 Serie 3 HFR3718ENMM French-Door-Kühl-/Gefrierkombi, 402 L, No Frost, Touch-Display, EEK E, Edelstahl | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/haier-fd-70-serie-3-hfr3718enmm-french-door-kuhl-gefrierkombi-402-l-no-frost-touch-display-eek-e-edelstahl-2877218",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Haier HTR3620CNMG Kühl-Gefrierkombination, 414 Liter, 205 cm Höhe, EEK C | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/haier-htr3620cnmg-kuhl-gefrierkombination-414-liter-205-cm-hohe-eek-c-2875650",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Serie 7 F4WV708P1E Waschmaschine – 8 kg, 68 l, TurboWash 39, AI DD, WLAN, Steam | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/lg-serie-7-f4wv708p1e-waschmaschine-8-kg-68-l-turbowash-39-ai-dd-wlan-steam-2876247",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG F4WX9092B Waschmaschine (9 kg Fassungsvermögen, 1.350 U/Min., EEK A, AI DD, TurboWash 360°, Smart Home mit LG ThinQ) | VSK-Frei | Saturn | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/lg-f4wx9092b-waschmaschine-9-kg-fassungsvermogen-1350-umin-eek-a-ai-dd-turbowash-360-smart-home-mit-lg-thinq-vsk-frei-saturn-2878011",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG F4WX7092W Waschmaschine Frontloader (9 kg, Energieklasse A-40%, 1.400 U/Min.) mit AI Wash & DD, TurboWash 360°, AquaLock, Weiß | mydealz",
+          "source": "mydealz.de",
+          "source_url": "https://www.mydealz.de/deals/lg-f4wx7092w-waschmaschine-frontloader-9-kg-energieklasse-a-40-1400-umin-mit-ai-wash-dd-turbowash-360-aqualock-weiss-2874992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "FR": {
+      "total": 103,
+      "products": {
+        "TV": 30,
+        "Refrigerator": 25,
+        "Washing Machine": 27,
+        "Monitor": 17,
+        "LG gram": 4
+      },
+      "brands": {
+        "LG": 44,
+        "TCL": 7,
+        "Hisense": 11,
+        "Samsung": 20,
+        "Haier": 15,
+        "Midea": 6
+      },
+      "chinese_count": 39,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "TV 48\" LG OLED48G5 - OLED Evo, 4K UHD, 144Hz, HDR10, Dolby Vision, FreeSync Premium / G-Sync, VRR & ALLM – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/tv-48-lg-oled48g5-oled-evo-4k-uhd-144hz-hdr10-dolby-vision-freesync-premium-g-sync-vrr-allm-3463645",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 77C6 TANDEM OLED – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/lg-77c6-tandem-oled-3464125",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TV 65\" TCL 65T69C - QLED, 165 cm, 4K UHD 3840x2160, HDR10+, Android TV, 3xHDMI, WiFi – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/tv-qled-tcl-65t69c-2026-65-165-cm-smart-tv-3462255",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TV 65\" Hisense 65U7S Pro - Dalle mat anti-reflet, QLED, 164 cm, 2026 - Hyper U Chateaugiron (35) – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/tv-hisense-65u7s-pro-3464424",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Réfrigérateur Multiportes LG GMBS30SDPY - 580L (369L/211L), Total No Frost, Wi-Fi ThinQ, Argent, Classe D",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/refrigerateur-multiportes-lg-gmbs30sdpy-580l-369l211l-total-no-frost-wi-fi-thinq-argent-classe-d-3457713",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Réfrigérateur combiné Haier HTW5620DNMGM - 59.5 x 205 cm – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/refrigerateur-combine-congel-en-bas-froid-ventile-no-frost-sans-givre-haier-3464695",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Réfrigérateur multi-portes Haier HCR3818ENMM - 467 L, Total No Frost, 35 dB, Classe E, 181,5 x 83,3 x 65 cm, Silver – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/refrigerateur-multi-portes-haier-hcr3818enmm-467-l-total-no-frost-35-db-classe-e-1815-x-833-x-65-cm-silver-3460105",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Réfrigérateur multi-portes Haier HFR3718ENMM - 402 L, no frost, 37 dB, Inox, 70x68,8x177,5 cm – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/refrigerateur-multi-portes-haier-hfr3718enmm-402-l-no-frost-37-db-inox-70x688x1775-cm-3464836",
+          "confidence": "high"
+        },
+        {
+          "brand": "Samsung",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Réfrigérateur Américain Samsung RS57DG410EB4 - 583L, Froid ventilé, Multi-Flow, Wi-Fi, SmartThings, Compresseur Digital Inverter",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/refrigerateur-americain-samsung-rs57dg410eb4-583-l-froid-ventile-multi-flow-wi-fi-smartthings-compresseur-digital-inverter-3459593",
+          "confidence": "high"
+        },
+        {
+          "brand": "Samsung",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "RRéfrigérateur Samsung RF65DG960ESR – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/rrefrigerateur-samsung-rf65dg960esr-3465034",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IT": {
+      "total": 98,
+      "products": {
+        "TV": 30,
+        "Refrigerator": 25,
+        "Washing Machine": 23,
+        "Monitor": 12,
+        "LG gram": 8
+      },
+      "brands": {
+        "LG": 52,
+        "TCL": 9,
+        "Hisense": 10,
+        "Haier": 9,
+        "Xiaomi": 3,
+        "Samsung": 8,
+        "Electrolux": 1,
+        "Midea": 6
+      },
+      "chinese_count": 34,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG, lo smart TV OLED da 42 pollici è l'affare del giorno: sconto esagerato | Libero Tecnologia",
+          "source": "libero.it",
+          "source_url": "https://www.libero.it/tecnologia/smart-tv-lg-oled-evo-ai-42-pollici-offerta-128064",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Black Friday Amazon, TV LG OLED scontati fino a 1.800 €: le offerte migliori - ItaliaTopGames",
+          "source": "italiatopgames.it",
+          "source_url": "https://www.italiatopgames.it/articoli/news/black-friday-amazon-tv-lg-oled-scontati-fino-a-1-800-e-le-offerte-migliori/162138/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG, lo smart TV OLED da 65 pollici in offerta: prezzo mai visto prima | Libero Tecnologia",
+          "source": "libero.it",
+          "source_url": "https://www.libero.it/tecnologia/smart-tv-lg-oled-evo-ai-65-promozione-127972",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG, crolla il prezzo dello smart TV OLED: maxi risparmio | Libero Tecnologia",
+          "source": "libero.it",
+          "source_url": "https://www.libero.it/tecnologia/tv-lg-oled-ai-65-pollici-promo-127794",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG OLED TV da 65 pollici a 1199€ su Amazon, sconto del 48% sul prezzo di lancio",
+          "source": "tuttotech.net",
+          "source_url": "https://www.tuttotech.net/news/2026/11/22/lg-oled-tv-da-65-pollici-a-1199e-su-amazon-sconto-del-48-sul-prezzo-di-lancio.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Smart TV LG OLED G6S a 899 per il Black Friday Amazon e un'offerta incredibile anche sul nuovo B6E da 65 pollici | Hardware Upgrade",
+          "source": "hwupgrade.it",
+          "source_url": "https://www.hwupgrade.it/news/audio-video/smart-tv-lg-oled-g6s-a-899-per-il-black-friday-amazon-e-un-offerta-incredibile-anche-sul-nuovo-b6e-da-65-pollici_162359.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "TV Black Friday offerte: OLED, QNED e LED LG",
+          "source": "webnews.it",
+          "source_url": "https://www.webnews.it/tv-black-friday-offerte-lg/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG OLED B6E 65 pollici: il TV 4K 2026 crolla di prezzo su Amazon! Sconto del 47% - ItaliaTopGames",
+          "source": "italiatopgames.it",
+          "source_url": "https://www.italiatopgames.it/articoli/news/lg-oled-b6e-65-pollici-il-tv-4k-2026-crolla-di-prezzo-su-amazon-sconto-del-47/161940/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "TV OLED in offerta per il Black Friday: LG e Samsung ai minimi storici",
+          "source": "hot-news.it",
+          "source_url": "https://www.hot-news.it/portal/news/22056-tv-oled-offerte-black-friday-lg-samsung",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Black Friday elettrodomestici sconti: LG OLED e De'Longhi in offerta",
+          "source": "webnews.it",
+          "source_url": "https://www.webnews.it/black-friday-elettrodomestici-sconti-offerte/",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "ES": {
+      "total": 91,
+      "products": {
+        "TV": 29,
+        "Refrigerator": 25,
+        "Washing Machine": 21,
+        "Monitor": 11,
+        "LG gram": 5
+      },
+      "brands": {
+        "LG": 59,
+        "Hisense": 5,
+        "TCL": 2,
+        "Haier": 5,
+        "Samsung": 15,
+        "Midea": 4,
+        "Xiaomi": 1
+      },
+      "chinese_count": 16,
+      "top_signals": [
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Early Black Friday Hisense TV Deals: Save Over $1,000",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/early-black-friday-hisense-tv-deals/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "La LG OLED G6 de 77\" Tandem RGB también se une al festival de ofertas del Black Friday por 1994 euros",
+          "source": "avpasion.com",
+          "source_url": "https://www.avpasion.com/lg-oled-g6-77-tandem-ofertas-black-friday/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "La LG OLED G6 de 65 pulgadas destroza su precio en el Black Friday: el chollo del año por 1333 euros",
+          "source": "avpasion.com",
+          "source_url": "https://www.avpasion.com/lg-oled-g6-precio-black-friday-chollo-1333-euros/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG OLED evo AI C6 2026 desde 836,00 € | Black Friday 2026 | ✓ Historial de precios en idealo",
+          "source": "idealo.es",
+          "source_url": "https://www.idealo.es/precios/210652008/lg-oled-evo-ai-c6-2026.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "La potentísima LG OLED G6 de 83\" RGB Tandem, a precio de locos por el Black Friday: ofertón por 2559 euros",
+          "source": "avpasion.com",
+          "source_url": "https://www.avpasion.com/lg-oled-g6-83-tandem-black-friday-oferta-2559/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Segunda oportunidad de oro: la LG OLED C6 de 77\" aguanta a 1499 euros en la tienda oficial",
+          "source": "avpasion.com",
+          "source_url": "https://www.avpasion.com/segunda-oportunidad-lg-oled-c6-77-1499/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "La LG OLED C6 de 55 a 83\" con descuentazo gracias a nuestro cupón exclusivo del 15% por el Black Friday",
+          "source": "avpasion.com",
+          "source_url": "https://www.avpasion.com/lg-oled-c6-83-descuento-cupon-black-friday/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Tener un auténtico cine en casa ahora es más fácil: esta TV OLED de LG tiene Dolby Vision, 65 pulgadas y más de 1000 € de descuento",
+          "source": "okdiario.com",
+          "source_url": "https://okdiario.com/okshopping/tecnologia/tener-autentico-cine-casa-ahora-mas-facil-esta-tv-oled-lg-tiene-dolby-vision-65-pulgadas-mas-1000-descuento-21010370",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Carrefour liquida un televisor OLED de alta gama y añade un cupón de casi 120 euros",
+          "source": "elmon.cat",
+          "source_url": "https://elmon.cat/consumidor/es/compras/carrefour-liquida-un-televisor-oled-de-alta-gama-y-anade-un-cupon-de-casi-120-euros-4302/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "OLED, QLED o Mini LED: da igual qué TV quieras, PcComponentes la tiene de oferta en su Black Friday",
+          "source": "xataka.com",
+          "source_url": "https://www.xataka.com/seleccion/oled-qled-mini-led-da-igual-que-tv-quieras-pccomponentes-tiene-oferta-su-black-friday",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "date_key": "2026-11-22",
+  "period_start": "2026-11-15",
+  "period_end": "2026-11-21"
+}

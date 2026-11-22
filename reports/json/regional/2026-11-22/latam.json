@@ -1,0 +1,371 @@
+{
+  "region": "latam",
+  "region_name_ko": "중남미",
+  "region_name_en": "Latin America",
+  "countries": [
+    "BR",
+    "MX",
+    "CL"
+  ],
+  "total_records": 164,
+  "country_breakdown": {
+    "BR": 118,
+    "MX": 32,
+    "CL": 14
+  },
+  "product_breakdown": {
+    "TV": 45,
+    "Refrigerator": 50,
+    "Washing Machine": 50,
+    "Monitor": 19
+  },
+  "brand_breakdown": {
+    "LG": 104,
+    "TCL": 6,
+    "Hisense": 18,
+    "Midea": 20,
+    "Samsung": 10,
+    "Haier": 4,
+    "Xiaomi": 2
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 53,
+    "Chinese Brand Threat Tracking": 74,
+    "Competitive Price & Positioning": 6,
+    "Consumer Sentiment": 31
+  },
+  "chinese_brand_total": 48,
+  "lg_total": 104,
+  "country_data": {
+    "BR": {
+      "total": 118,
+      "products": {
+        "TV": 34,
+        "Refrigerator": 37,
+        "Washing Machine": 31,
+        "Monitor": 16
+      },
+      "brands": {
+        "LG": 71,
+        "TCL": 6,
+        "Hisense": 12,
+        "Midea": 16,
+        "Samsung": 10,
+        "Xiaomi": 1,
+        "Haier": 2
+      },
+      "chinese_count": 36,
+      "top_signals": [
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Por R$ 3.299: Smart TV 65\" TCL 4K UHD MiniLED 120Hz Google TV 65C6K | Pelando",
+          "source": "pelando.com.br",
+          "source_url": "https://www.pelando.com.br/d/smart-tv-65-tcl-4k-uhd-miniled-120hz-google-tv-65c6k-9cd0",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG OLED evo AI C6 aposta em 165Hz e Preto Perfeito para elevar a experiência gamer – Gamers & Games",
+          "source": "gamersegames.com.br",
+          "source_url": "https://www.gamersegames.com.br/2026/11/18/lg-oled-evo-ai-c6-aposta-em-165hz-e-preto-perfeito-para-elevar-a-experiencia-gamer/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "TVs LG OLED apostam em 165 Hz e contraste absoluto para jogos de nova geração - Não Sei Nada",
+          "source": "naoseinada.com.br",
+          "source_url": "https://naoseinada.com.br/2026/11/20/tvs-lg-oled-apostam-em-165-hz-e-contraste-absoluto-para-jogos-de-nova-geracao/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Esquenta Black Friday LG 2026 ao vivo | 15% OFF em TVs e mais | LG LIVE - JF Ar Condicionado",
+          "source": "jfarcondicionado.com.br",
+          "source_url": "https://jfarcondicionado.com.br/esquenta-black-friday-lg-2026-ao-vivo-15-off-em-tvs-e-mais-lg-live/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Vencedora dos Prémios 4gnews, esta Smart TV LG cai ao menor preço de sempre na Worten - 4gnews",
+          "source": "4gnews.pt",
+          "source_url": "https://4gnews.pt/vencedora-dos-premios-4gnews-esta-smart-tv-lg-cai-ao-menor-preco-de-sempre-na-worten/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "TVs LG OLED elevam o padrão gráfico de jogos de nova geração com painel de 165Hz e contraste absoluto » Inteligência Móvel",
+          "source": "inteligenciamovel.com.br",
+          "source_url": "https://www.inteligenciamovel.com.br/tvs-lg-oled-elevam-o-padrao-grafico-de-jogos-de-nova-geracao-com-painel-de-165hz-e-contraste-absoluto/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Melhor Smart TV OLED para comprar | Guia do TudoCelular - TudoCelular.com",
+          "source": "tudocelular.com",
+          "source_url": "https://www.tudocelular.com/lg/noticias/n145178/guia-comprar-melhor-tv-oled.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG OLED C6 é boa? Análise e preços no Brasil em 2026",
+          "source": "tecnoreviews.com.br",
+          "source_url": "https://tecnoreviews.com.br/lg-oled-c6-e-boa/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TV QLED da TCL de 55 polegadas já custa cerca de 32% menos",
+          "source": "oficinadanet.com.br",
+          "source_url": "https://www.oficinadanet.com.br/ofertas/74330-tv-qled-4k-de-55-polegadas-da-tcl-esta-bem-mais-barata-que-na-estreia",
+          "confidence": "medium"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TV TCL C6K de 55” fica R$ 1 mil mais barata em oferta antes da Black Friday • Tecnoblog",
+          "source": "tecnoblog.net",
+          "source_url": "https://tecnoblog.net/achados/tv-tcl-c6k-de-55-fica-r-1-mil-mais-barata-em-oferta-antes-da-black-friday/",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "MX": {
+      "total": 32,
+      "products": {
+        "TV": 9,
+        "Refrigerator": 8,
+        "Washing Machine": 12,
+        "Monitor": 3
+      },
+      "brands": {
+        "LG": 24,
+        "Hisense": 4,
+        "Haier": 1,
+        "Midea": 3
+      },
+      "chinese_count": 8,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Pantalla OLED LG de 55’’ baja a $16,999 MXN en Suburbia; integra tecnología 4K y sonido envolvente | Heraldo Binario",
+          "source": "heraldobinario.com.mx",
+          "source_url": "https://www.heraldobinario.com.mx/tendencias/2026/11/16/pantalla-oled-lg-de-55-baja-a-16999-mxn-en-suburbia-integra-tecnologia-4k-y-sonido-envolvente-43606.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Coppel rebaja pantalla Smart TV LG OLED de 55’’: con colores más precisos y reales | Heraldo Binario",
+          "source": "heraldobinario.com.mx",
+          "source_url": "https://www.heraldobinario.com.mx/tendencias/2026/11/22/coppel-rebaja-pantalla-smart-tv-lg-oled-de-55-con-colores-mas-precisos-y-reales-43770.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "OLED, QLED o Mini LED: da igual qué TV quieras, PcComponentes la tiene de oferta en su Black Friday « SerNoticias.com.mx",
+          "source": "sernoticias.com.mx",
+          "source_url": "https://www.sernoticias.com.mx/2026/11/19/oled-qled-o-mini-led-da-igual-que-tv-quieras-pccomponentes-la-tiene-de-oferta-en-su-black-friday/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG quiere que renueves tus electrodomésticos en el Buen Fin 2026 con hasta 60% de descuento e instalación gratis",
+          "source": "xataka.com.mx",
+          "source_url": "https://www.xataka.com.mx/seleccion/lg-quiere-que-renueves-tus-electrodomesticos-buen-fin-2026-60-descuento-e-instalacion-gratis",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG: descuentos de hasta 60% en su tienda en línea por El Buen Fin 2026",
+          "source": "novedadescampeche.com.mx",
+          "source_url": "https://www.novedadescampeche.com.mx/lg-buen-fin-60-descuento",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "El Buen Fin 2026 en Amazon está rematando la pantalla perfecta para tu sala: Hisense U8QG ULED 4K de 100 pulgadas",
+          "source": "xataka.com.mx",
+          "source_url": "https://www.xataka.com.mx/seleccion/buen-fin-2026-amazon-esta-rematando-pantalla-perfecta-para-tu-sala-hisense-u8qg-uled-4k-100-pulgadas",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "El Corte Inglés ya ha empezado su Black Friday anticipado con ofertas en teles, auriculares, robots aspiradores y más « SerNoticias.com.mx",
+          "source": "sernoticias.com.mx",
+          "source_url": "https://www.sernoticias.com.mx/2026/11/19/el-corte-ingles-ya-ha-empezado-su-black-friday-anticipado-con-ofertas-en-teles-auriculares-robots-aspiradores-y-mas/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Best Hisense deal: Save $500 on the Hisense 65-inch E7 Cinema Series Hi-QLED Mini-LED 4K TV | Mashable",
+          "source": "mashable.com",
+          "source_url": "https://mashable.com/tech/nov-18-hisense-e7-cinema-series-early-black-friday-deal",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Los 5 Mejores Modelos De Pantalla Hisense 55 4k",
+          "source": "web.espacio18.com.mx",
+          "source_url": "https://web.espacio18.com.mx/hogar-y-cocina/pantallas/pantalla-hisense-55-4k/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Frigorífico Combi LG GBV5240APY - El Parque Electrodomésticos",
+          "source": "elparqueelectrodomesticos.com",
+          "source_url": "https://elparqueelectrodomesticos.com/frigorifico-combi-lg-gbv5240apy/",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "CL": {
+      "total": 14,
+      "products": {
+        "TV": 2,
+        "Refrigerator": 5,
+        "Washing Machine": 7
+      },
+      "brands": {
+        "Hisense": 2,
+        "LG": 9,
+        "Haier": 1,
+        "Xiaomi": 1,
+        "Midea": 1
+      },
+      "chinese_count": 4,
+      "top_signals": [
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Walmart’s 50-inch Hisense 4K Google Smart TV is on sale for $158",
+          "source": "tech.yahoo.com",
+          "source_url": "https://tech.yahoo.com/home-entertainment/tvs/deals/articles/walmart-50-inch-hisense-4k-190904704.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "I've picked out six Sony and Hisense TVs with deep Black Friday discounts worth a look - Digital Trends",
+          "source": "digitaltrends.com",
+          "source_url": "https://www.digitaltrends.com/home-theater/sony-hisense-black-friday-tv-deals-2026/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Black Friday en Carrefour: esta tele Mini RGB de nueva generación de LG cuesta ahora apenas 550 euros",
+          "source": "xatakahome.com",
+          "source_url": "https://www.xatakahome.com/seleccion/black-friday-carrefour-esta-tele-mini-rgb-nueva-generacion-lg-cuesta-ahora-apenas-550-euros",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "510L de frigorífico y dos puertas: este modelo de marca española no tiene rival si cabe en tu cocina",
+          "source": "20minutos.es",
+          "source_url": "https://www.20minutos.es/ofertas-descuentos/comprar-frigorifico-americano-cecotec-bolero-coolmarket-fd-510-oferta_7061802_0.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Pichanal: Frigorífico Bermejo se amplió y exporta el 80% del producto",
+          "source": "eltribuno.com",
+          "source_url": "https://www.eltribuno.com/municipios/2026-11-18-0-0-0-pichanal-frigorifico-bermejo-se-amplio-y-exporta-el-80-del-producto",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Mercado Libre: Monitor LG 144hz de 24 pulgadas | Pagando en Oxxo",
+          "source": "promodescuentos.com",
+          "source_url": "https://www.promodescuentos.com/ofertas/monitor-lg-144hz-de-24-pulgadas-1210465",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "\"The Haier has fallen, better known as El Frío,\" bitter humor for a \"dead\" refrigerator due to the power outages.",
+          "source": "en.cibercuba.com",
+          "source_url": "https://en.cibercuba.com/noticias/2026-11-15-u1-e209395-s27065-nid345772-ha-caido-haier-conocido-frio-humor-amargo",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "Mercado Libre: LAVASECADORA SAMSUNG 22KG | Con Santander + cupón - promodescuentos.com",
+          "source": "promodescuentos.com",
+          "source_url": "https://www.promodescuentos.com/ofertas/lavasecadora-samsung-22kg-1211198",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "Muebles América: Centro De Lavado Mabe MCL2440PPDG0 24 Kg Grafito Gas Y Eléctrico - promodescuentos.com",
+          "source": "promodescuentos.com",
+          "source_url": "https://www.promodescuentos.com/ofertas/centro-de-lavado-mabe-mcl2440ppdg0-24-kg-grafito-gas-y-electrico-1210800",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Amazon: Hisense WSA1804P-Lavadora doble tina, Semiautomática, 18 Kg, Gris - promodescuentos.com",
+          "source": "promodescuentos.com",
+          "source_url": "https://www.promodescuentos.com/ofertas/hisense-wsa1804p-lavadora-doble-tina-semiautomatica-18-kg-gris-1212105",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "date_key": "2026-11-22",
+  "period_start": "2026-11-15",
+  "period_end": "2026-11-21"
+}

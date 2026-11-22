@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-11-15T14:57:56.385Z",
-  "total_weeks": 41,
-  "latest_week": "2026-11-15",
+  "generated_at": "2026-11-22T15:29:45.758Z",
+  "total_weeks": 42,
+  "latest_week": "2026-11-22",
   "weeks": [
+    {
+      "week": "2026-11-22",
+      "report_period": {
+        "start": "2026-11-15",
+        "end": "2026-11-21"
+      },
+      "version": "Weekly Vol.2026-11-22-R2",
+      "generated_at": "2026-11-22T15:25:34.139Z",
+      "metrics": {
+        "covered_countries": 14,
+        "lg_promotion_signals": 441,
+        "competitor_promotion_signals": 9,
+        "chinese_threat_signals": 14,
+        "consumer_negative_countries": 9,
+        "critical_country_count": 3
+      },
+      "critical_countries": [
+        "🇩🇪 독일 (DE)",
+        "🇫🇷 프랑스 (FR)",
+        "🇮🇹 이탈리아 (IT)"
+      ],
+      "executive_key_insights": [
+        "**Black Friday 슈퍼 사이클 돌입**: 전 세계 16개국에서 LG 프로모션 441건이 동시 감지되며 전주(399건) 대비 10.5% 급증. TV(OLED C6/G6)와 함께 냉장고·세탁기·모니터·gram Book 14까지 멀티 카테고리 프로모션이 동시 가동되는 사상 최대 규모의 Black Friday 시즌으로 진입.",
+        "**중국 브랜드 협공 가속화**: TCL·Hisense(MS) + Haier·Midea(HS) 4대 브랜드가 Black Friday를 활용해 가격 선점에 나서며 위협 건수 325건 감지. 특히 🇩🇪 독일(39건)·🇫🇷 프랑스(39건)·🇧🇷 브라질(36건)에서 세탁기·냉장고 영역까지 Haier/Midea가 집중 공세를 펼치고 있어 HS 사업 가격 포지셔닝 방어가 시급.",
+        "**gram Book 14·UltraGear OLED 모니터 신제품 모멘텀**: LG gram Book 14($499.99~$799.99)가 미국·영국·유럽 전역에서 론칭되며 MacBook 대항마 포지셔닝 성공 조짐. 동시에 LG UltraGear 280Hz Tandem OLED 모니터가 Black Friday를 통해 $399까지 진입가 확대, 프리미엄 게이밍 시장 점유율 확장 기회 창출."
+      ],
+      "links": {
+        "html": "./2026-11-22/index.html",
+        "pdf": "../pdf/LG_Global_D2C_Weekly_Intelligence_2026-11-22_R2_16country.pdf",
+        "md": "../md/LG_Global_D2C_Weekly_Intelligence_2026-11-22_R2_16country.md",
+        "share": "./2026-11-22/share.html"
+      }
+    },
     {
       "week": "2026-11-15",
       "report_period": {

@@ -1,0 +1,261 @@
+{
+  "region": "nam",
+  "region_name_ko": "북미",
+  "region_name_en": "North America",
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "total_records": 172,
+  "country_breakdown": {
+    "US": 148,
+    "CA": 24
+  },
+  "product_breakdown": {
+    "TV": 44,
+    "Refrigerator": 46,
+    "Washing Machine": 38,
+    "Monitor": 23,
+    "LG gram": 21
+  },
+  "brand_breakdown": {
+    "LG": 123,
+    "TCL": 10,
+    "Samsung": 5,
+    "Haier": 17,
+    "Midea": 17
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 67,
+    "Chinese Brand Threat Tracking": 56,
+    "Competitive Price & Positioning": 26,
+    "Consumer Sentiment": 23
+  },
+  "chinese_brand_total": 44,
+  "lg_total": 123,
+  "country_data": {
+    "US": {
+      "total": 148,
+      "products": {
+        "TV": 41,
+        "Refrigerator": 40,
+        "Washing Machine": 26,
+        "Monitor": 22,
+        "LG gram": 19
+      },
+      "brands": {
+        "LG": 114,
+        "TCL": 8,
+        "Samsung": 4,
+        "Haier": 12,
+        "Midea": 10
+      },
+      "chinese_count": 30,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Best Buy's Huge Black Friday OLED TV Sale Offers Up to 57% Off Your Favorite Brands - CNET",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/best-buy-black-friday-oled-tv-deals/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "I found the best Black Friday OLED TV deals this weekend — get nearly 50% off LG C6 and the glare-free Samsung S90H | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/tvs/oled-tvs/best-oled-tv-deals-black-friday-november-21-2026",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "I'm finding the best Black Friday deals in 2026 — LG OLED TVs, AirPods, Galaxy S26 Ultra, Sony headphones, Garmin smartwatches, and more",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/live/news/early-black-friday-sales-us-20-november",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "The 5 Best LG TVs of 2026: Reviews and Smart Features - RTINGS.com",
+          "source": "rtings.com",
+          "source_url": "https://www.rtings.com/tv/reviews/lg",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Best TVs of 2026: Expert Tested, Compared and Reviewed - CNET",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/best-tv/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Black Friday TV deals are here: record-low prices on LG C6 OLED, Samsung S90H, Sony, TCL Mini-LED and more",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/televisions/black-friday-tv-deals-2026-smart-tvs-from-usd69-usd1-350-off-lg-c6-oled-big-savings-on-sony-samsung-tcl-mini-led-and-more",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Black Friday refrigerator deals are live: Save up to 47% off my top picks from Samsung, LG, Whirlpool and more | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/home/home-appliances/the-black-friday-refrigerator-sales",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Promo Codes: 20% Off in November 2026",
+          "source": "daily.slickdeals.net",
+          "source_url": "https://daily.slickdeals.net/stores/lg-promo-codes/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Promo Codes in Nov 2026 | 20% OFF | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/tvs/lg-coupon-codes",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Réfrigérateur Multi-portes HAIER Noir Inox anti-traces – Dealabs.com",
+          "source": "dealabs.com",
+          "source_url": "https://www.dealabs.com/bons-plans/refrigerateur-multi-portes-haier-noir-inox-anti-traces-3459198",
+          "confidence": "high"
+        }
+      ]
+    },
+    "CA": {
+      "total": 24,
+      "products": {
+        "TV": 3,
+        "Refrigerator": 6,
+        "Washing Machine": 12,
+        "Monitor": 1,
+        "LG gram": 2
+      },
+      "brands": {
+        "LG": 9,
+        "Samsung": 1,
+        "TCL": 2,
+        "Midea": 7,
+        "Haier": 5
+      },
+      "chinese_count": 14,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Amazon Black Friday deal drops LG mini LED TV to a new low price - PC Guide",
+          "source": "pcguide.com",
+          "source_url": "https://www.pcguide.com/deals/amazon-black-friday-deal-drops-lg-mini-led-tv-to-a-new-low-price/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LF27NCH10S LG French Door Refrigerator 36 inch 26.5 cu. ft. Canada - Sale! Best Price, Reviews and Specs",
+          "source": "canadianappliance.ca",
+          "source_url": "https://www.canadianappliance.ca/product/LG_LF27NCH10S_French_Door_Refrigerator_LG_LF27NCH10S_OB.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Appliances - Kitchen Appliances, Home Appliances - Homedepot.ca",
+          "source": "homedepot.ca",
+          "source_url": "https://www.homedepot.ca/en/home/categories/appliances.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Consumer Sentiment",
+          "value": "Best Refrigerator Brand in Canada: Reliability Data | Merit – Merit Home Furniture",
+          "source": "merithomefurniture.ca",
+          "source_url": "https://www.merithomefurniture.ca/blogs/guides/best-refrigerator-brand-canada",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Best Stackable Washer Dryer: Towers, Kits, Prices | Merit – Merit Home Furniture",
+          "source": "merithomefurniture.ca",
+          "source_url": "https://www.merithomefurniture.ca/blogs/guides/best-stackable-washer-dryer",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Consumer Sentiment",
+          "value": "LG Washer Leaking From Dispenser | Viscount Alexander Park",
+          "source": "techvill.ca",
+          "source_url": "https://techvill.ca/ottawa-washer-lg-viscount-alexander-park-dispenser-leak",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Consumer Sentiment",
+          "value": "LG Washer Humming, Not Draining Repair | Manotick, Ottawa",
+          "source": "techvill.ca",
+          "source_url": "https://techvill.ca/ottawa-washer-lg-manotick-humming-drain-pump",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Samsung",
+          "product": "Monitor",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Samsung Odyssey OLED G8 Monitor Review",
+          "source": "tech.yahoo.com",
+          "source_url": "https://tech.yahoo.com/computing/articles/samsung-odyssey-oled-g8-monitor-190000700.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "LG gram",
+          "pillar": "Consumer Sentiment",
+          "value": "A small latte and a chat, please: Why this B.C. café owner put conversation on the menu | CBC News",
+          "source": "cbc.ca",
+          "source_url": "https://www.cbc.ca/news/canada/british-columbia/cafe-conversation-and-coffee-bc-9.7424432?cmp=rss",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "LG gram",
+          "pillar": "Consumer Sentiment",
+          "value": "Представлен LG gram Book 14 — легкий ноутбук на Intel Core 5 с автономностью до 30,5 часов » InfoCity",
+          "source": "infocity.tech",
+          "source_url": "https://infocity.tech/2026/11/predstavlen-lg-gram-book-14-legkij-noutbuk-na-intel-core-5-s-avtonomnostyu-do-305-chasov/",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "date_key": "2026-11-22",
+  "period_start": "2026-11-15",
+  "period_end": "2026-11-21"
+}
