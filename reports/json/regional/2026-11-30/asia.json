@@ -1,0 +1,279 @@
+{
+  "region": "asia",
+  "region_name_ko": "아시아 태평양",
+  "region_name_en": "Asia Pacific",
+  "countries": [
+    "AU",
+    "TW",
+    "SG",
+    "TH"
+  ],
+  "total_records": 151,
+  "country_breakdown": {
+    "AU": 77,
+    "TW": 74
+  },
+  "product_breakdown": {
+    "TV": 38,
+    "Refrigerator": 41,
+    "Washing Machine": 42,
+    "Monitor": 18,
+    "LG gram": 12
+  },
+  "brand_breakdown": {
+    "LG": 104,
+    "TCL": 7,
+    "Hisense": 12,
+    "Haier": 14,
+    "Samsung": 2,
+    "Midea": 12
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 39,
+    "Chinese Brand Threat Tracking": 49,
+    "Competitive Price & Positioning": 19,
+    "Consumer Sentiment": 44
+  },
+  "chinese_brand_total": 45,
+  "lg_total": 104,
+  "country_data": {
+    "AU": {
+      "total": 77,
+      "products": {
+        "TV": 21,
+        "Refrigerator": 21,
+        "Washing Machine": 24,
+        "Monitor": 8,
+        "LG gram": 3
+      },
+      "brands": {
+        "LG": 42,
+        "TCL": 6,
+        "Haier": 12,
+        "Samsung": 2,
+        "Midea": 11,
+        "Hisense": 4
+      },
+      "chinese_count": 33,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 48 Inch OLED AI B6 4K Smart TV OLED48B6PSA $1,139.98 @ Costco Wholesale - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986280",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "[NSW, ACT, VIC, QLD] LG 55\" OLED evo AI C6 4K Smart TV 2026 & LG H7 Soundbar $3,263 + Delivery ($0 C&C) @ Bing Lee - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986064",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "I’m still tracking Black Friday TV deals — shop these 25+ discounts on LG, Samsung, Sony and more before it's too late | TechRadar",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/televisions/ive-already-found-17-early-black-friday-tv-deals-worth-nabbing-save-big-on-lg-samsung-sony-and-more",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 85 Inch QNED70B AI Mini LED 4K Smart TV 85QNED70BSA $1,399.99 delivered @ Costco Wholesale - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986424",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 65 C7L SQD-Mini LED Google 4K UHD TV $1345 + Delivery ($0 C&C) @JB Hi-Fi - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986206",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "$1695 JB-Hifi TCL 75\" C7L SQD-Mini LED 4K UHD Google TV with Gemini [2026] - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/985812",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 65\" P8LS 4K QD Mini LED Google TV (65P8LS) $795 + Delivery ($0 C&C) @ JB Hi-Fi - Today Only - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/985832",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "'The definition of value for money': The TCL C7L is one of the most impressive TVs I've tested this year, delivering excellent bang for your buck",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/televisions/tcl-c7l-review",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 420l Bottom Mount Fridge GB-455uple $698 + Delivery @ Retravision - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986234",
+          "confidence": "high"
+        },
+        {
+          "brand": "Midea",
+          "product": "Washing Machine",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Black Friday / Cyber Monday 2026 Deals & Promotions - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/pages/black-friday",
+          "confidence": "high"
+        }
+      ]
+    },
+    "TW": {
+      "total": 74,
+      "products": {
+        "TV": 17,
+        "Refrigerator": 20,
+        "Washing Machine": 18,
+        "Monitor": 10,
+        "LG gram": 9
+      },
+      "brands": {
+        "LG": 62,
+        "Hisense": 8,
+        "TCL": 1,
+        "Midea": 1,
+        "Haier": 2
+      },
+      "chinese_count": 12,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "24 吋螢幕不到 2000 元！燦坤黑五購物節起跑 - 自由電子報 3C科技",
+          "source": "3c.ltn.com.tw",
+          "source_url": "https://3c.ltn.com.tw/news/68390",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "好市多黑五Day8優惠出爐！洗碗機、電視現省1萬元 - ENN台灣電報",
+          "source": "enn.tw",
+          "source_url": "https://enn.tw/815167/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "2026 好市多黑五 11/27 優惠清單！MSI 筆電省 1.39 萬、TCL 75 吋電視省 8000 - 蘋果仁 - 果仁 iPhone/iOS/好物推薦科技媒體",
+          "source": "applealmond.com",
+          "source_url": "https://applealmond.com/posts/333911",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "2026 好市多黑五 11/23 優惠清單！85 吋電視省 2.3 萬、35 款折扣與活動日期一次看 - 蘋果仁 - 果仁 iPhone/iOS/好物推薦科技媒體",
+          "source": "applealmond.com",
+          "source_url": "https://applealmond.com/posts/333332",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Black Friday 及 Cyber Monday 2026 香港優惠",
+          "source": "bowtie.com.hk",
+          "source_url": "https://www.bowtie.com.hk/learn/black-friday-lg/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "好市多黑五Day6省3萬！LG除濕機、黃金特價等到了 11/28優惠清單 | 生活消費 | 生活 | NOWnews今日新聞",
+          "source": "nownews.com",
+          "source_url": "https://www.nownews.com/news/6896108",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Top LG Promo Codes and Coupons for November 2026",
+          "source": "wired.com",
+          "source_url": "https://www.wired.com/story/lg-promo-code/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "金條優惠來了！好市多黑五Day 6亮點曝光 財富女神、LG除濕機折扣有感 | 流行消費 | 生活 | 聯合新聞網",
+          "source": "udn.com",
+          "source_url": "https://udn.com/news/story/7270/9906284",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "2026电视划算选购指南 莱茵护眼+高刷+语音控制一步到位_海信 55E5Q_电视-中关村在线",
+          "source": "tv.zol.com.cn",
+          "source_url": "https://tv.zol.com.cn/1277/12774442.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "海信E8电视和其他品牌比性能售后怎么样？3个维度说清+FAQ",
+          "source": "weibo.com",
+          "source_url": "https://weibo.com/2/detail/comos:nizpqmy1711907",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "SG": {
+      "total": 0,
+      "products": {},
+      "brands": {},
+      "chinese_count": 0,
+      "top_signals": []
+    },
+    "TH": {
+      "total": 0,
+      "products": {},
+      "brands": {},
+      "chinese_count": 0,
+      "top_signals": []
+    }
+  },
+  "date_key": "2026-11-30",
+  "period_start": "2026-11-22",
+  "period_end": "2026-11-28"
+}

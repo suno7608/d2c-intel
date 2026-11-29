@@ -1,0 +1,263 @@
+{
+  "region": "nam",
+  "region_name_ko": "북미",
+  "region_name_en": "North America",
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "total_records": 189,
+  "country_breakdown": {
+    "US": 160,
+    "CA": 29
+  },
+  "product_breakdown": {
+    "TV": 48,
+    "Refrigerator": 41,
+    "Washing Machine": 37,
+    "Monitor": 36,
+    "LG gram": 27
+  },
+  "brand_breakdown": {
+    "LG": 146,
+    "TCL": 11,
+    "Samsung": 3,
+    "Haier": 9,
+    "Hisense": 3,
+    "Midea": 17
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 73,
+    "Chinese Brand Threat Tracking": 57,
+    "Competitive Price & Positioning": 24,
+    "Consumer Sentiment": 35
+  },
+  "chinese_brand_total": 40,
+  "lg_total": 146,
+  "country_data": {
+    "US": {
+      "total": 160,
+      "products": {
+        "TV": 42,
+        "Refrigerator": 34,
+        "Washing Machine": 25,
+        "Monitor": 35,
+        "LG gram": 24
+      },
+      "brands": {
+        "LG": 131,
+        "TCL": 10,
+        "Samsung": 3,
+        "Haier": 5,
+        "Hisense": 2,
+        "Midea": 9
+      },
+      "chinese_count": 26,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Best Buy OLED TV Black Friday Deals: Up to 57% Off LG, Samsung",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/best-buy-black-friday-oled-tv-deals/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Black Friday OLED TV deals: the very best offers on elite and budget models from LG, Samsung, Sony and more | TechRadar",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/televisions/black-friday-oled-tv-deals-the-very-best-offers-on-elite-and-budget-models-from-lg-samsung-sony-and-more",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Thinking About a TV Upgrade? LG’s 65-Inch OLED C6 Is 54% Off for Black Friday - CNET",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/lg-65-inch-oled-evo-c6-tv-deal/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "The best Black Friday TV deals live: save on LG OLED, Samsung, TCL, Roku, Sony and more — and get personlized advice from our experts | TechRadar",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/live/news/black-friday-tv-deals-live-2026-november-27",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "150+ Best Black Friday deals 2026 — record-low prices on LG OLED TVs, AirPods, Sony XM6, Ring doorbells and more | TechRadar",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/live/news/black-friday-sales-us-22-november-2026",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG QNED84B QNED evo AI Mini LED 4K TV (2026): 55\" $384, 75\" - 2026-11-26",
+          "source": "slickdeals.net",
+          "source_url": "https://slickdeals.net/f/20409726-lg-qned84b-4k-qned-miniled-hdr10-120hz-tv-2026-55-384-75-640-at-electronic-express-store-via-ebay",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG’s Answer to Samsung’s Frame TV Just Got a Black Friday Discount - CNET",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/lg-frame-tv-black-friday-discount/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Best TVs of 2026: Expert Tested, Compared and Reviewed - CNET",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/best-tv/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "The 5 Best 4k TVs of 2026 - RTINGS.com",
+          "source": "rtings.com",
+          "source_url": "https://www.rtings.com/tv/reviews/best/by-resolution/4k-ultra-hd-uhd",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "The best 55-inch 4K TVs for all budgets, all tested by our experts",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/best/55-inch-4k-tv",
+          "confidence": "high"
+        }
+      ]
+    },
+    "CA": {
+      "total": 29,
+      "products": {
+        "TV": 6,
+        "Refrigerator": 7,
+        "Washing Machine": 12,
+        "Monitor": 1,
+        "LG gram": 3
+      },
+      "brands": {
+        "LG": 15,
+        "TCL": 1,
+        "Hisense": 1,
+        "Midea": 8,
+        "Haier": 4
+      },
+      "chinese_count": 14,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "I’m vetting the best Black Friday TV deals — lowest prices on LG, Samsung, Sony, TCL and more | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/tvs/4k-tvs/im-vetting-the-best-black-friday-tv-deals-lowest-prices-on-lg-samsung-sony-tcl-and-more",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Last chance Black Friday deal on massive, ultra-thin 83 inch LG W6 OLED TV will save you thousands! - PC Guide",
+          "source": "pcguide.com",
+          "source_url": "https://www.pcguide.com/deals/last-chance-black-friday-deal-on-massive-ultra-thin-83-inch-lg-w6-oled-tv-will-save-you-thousands/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "The 2025 65\" LG Evo C5 4K OLED TV Gets Slashed to its Lowest Price Ever, Now the Best High-End TV Deal for Black Friday",
+          "source": "ign.com",
+          "source_url": "https://www.ign.com/articles/lg-evo-c5-4k-oled-tv-deal-black-friday-sale-2026",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Great Savings This Week | Costco",
+          "source": "costco.ca",
+          "source_url": "https://www.costco.ca/o/-/coupons",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Gurgaon man buys Rs 1.73 lakh LG refrigerator, faces five compressor failures, consumer commission orders replacement and Rs 61,000 payout | Gurgaon News - The Times of India",
+          "source": "timesofindia.indiatimes.com",
+          "source_url": "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-man-buys-rs-1-73-lakh-lg-refrigerator-faces-five-compressor-failures-consumer-commission-orders-replacement-and-rs-61000-payout/articleshow/136121985.cms",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Consumer Sentiment",
+          "value": "🛡️ LG Appliance Repair 5⭐Google Reviews 🕙 Same-Day!",
+          "source": "fix-appliance.ca",
+          "source_url": "https://fix-appliance.ca/lg-appliance-repair/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Consumer Sentiment",
+          "value": "Best Appliance Brands in Canada for 2025 (Reliability, Value, and Repair Rates) | Appliance Service Plus Toronto Blog",
+          "source": "applianceserviceplus.ca",
+          "source_url": "https://applianceserviceplus.ca/blog/best-appliance-brands-2025-canada",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Fridge Repair Kitchener & Brantford | Same-Day",
+          "source": "fix-appliance.ca",
+          "source_url": "https://fix-appliance.ca/fridge-repair-service-same-day/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "FROM MOVIE AND GAME NIGHTS TO SMART HOME INNOVATION: LG CANADA UNWRAPS ITS HOLIDAY GIFT GUIDE AND SEASONAL SAVINGS",
+          "source": "newswire.ca",
+          "source_url": "https://www.newswire.ca/news-releases/from-movie-and-game-nights-to-smart-home-innovation-lg-canada-unwraps-its-holiday-gift-guide-and-seasonal-savings-801223384.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Best Top Load Washer: 11 Ranked for Island Homes | Merit – Merit Home Furniture",
+          "source": "merithomefurniture.ca",
+          "source_url": "https://www.merithomefurniture.ca/blogs/guides/best-top-load-washer",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "date_key": "2026-11-30",
+  "period_start": "2026-11-22",
+  "period_end": "2026-11-28"
+}
