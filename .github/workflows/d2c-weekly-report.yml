@@ -196,13 +196,31 @@ jobs:
       # ── Step 7: Email ──
       # Deploy has already finished. A failed send fails this job
       # without skipping report generation or the Pages deploy.
-      # Gmail API auth is the OAuth token at GOOGLE_TOKEN_PATH.
+      # The runner has no Google OAuth file. Materialize
+      # secrets.GOOGLE_TOKEN_JSON and point GOOGLE_TOKEN_PATH at it.
       - name: Send email report
         id: email
         if: always()
         env:
           REPORT_RECIPIENTS: ${{ vars.REPORT_RECIPIENTS }}
-        run: python scripts/d2c_email_sender.py "$DATE_KEY"
+          GOOGLE_TOKEN_JSON: ${{ secrets.GOOGLE_TOKEN_JSON }}
+          GOOGLE_TOKEN_PATH: /tmp/google-token.json
+        run: |
+          token_path="$GOOGLE_TOKEN_PATH"
+          cleanup() {
+            rm -f "$token_path"
+          }
+          trap cleanup EXIT
+          if [ -z "${GOOGLE_TOKEN_JSON}" ]; then
+            echo "ERROR: GOOGLE_TOKEN_JSON is empty" >&2
+            exit 1
+          fi
+          # Write via the env var so quotes and newlines in the JSON
+          # are not re-parsed by the shell. Restrict the file to this user.
+          (umask 077; printf '%s' "$GOOGLE_TOKEN_JSON" > "$token_path")
+          chmod 600 "$token_path"
+          unset GOOGLE_TOKEN_JSON
+          python scripts/d2c_email_sender.py "$DATE_KEY"
 
       # ── Step 8: Summary ──
       - name: Job summary
@@ -223,5 +241,5 @@ jobs:
           fi
 
           echo "- **Hub URL:** https://suno7608.github.io/d2c-intel/" >> $GITHUB_STEP_SUMMARY
-          echo "- **Report URL:** https://suno7608.github.io/d2c-intel/${{ env.DATE_KEY }}/index.html" >> $GITHUB_STEP_SUMMARY
+          echo "- **Report URL:** https://suno7608.github.io/d2c-intel/reports/html/${{ env.DATE_KEY }}/index.html" >> $GITHUB_STEP_SUMMARY
           echo "- **Email:** ${{ steps.email.outcome }}" >> "$GITHUB_STEP_SUMMARY"
