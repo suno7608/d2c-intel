@@ -13,7 +13,7 @@ Usage (via translate_report_to_english.sh):
 
 Environment:
     ANTHROPIC_API_KEY        — Anthropic API key (required)
-    CLAUDE_MODEL_TRANSLATE   — 모델 지정 (default: claude-sonnet-4-5-20250929)
+    CLAUDE_MODEL_TRANSLATE   — 모델 지정 (default: claude-sonnet-4-6)
 """
 
 import os
@@ -22,7 +22,7 @@ from pathlib import Path
 
 import anthropic
 
-DEFAULT_MODEL = "claude-sonnet-4-5-20250929"
+DEFAULT_MODEL = "claude-sonnet-4-6"
 
 
 def main():

@@ -11,7 +11,7 @@ Usage:
 
 Environment:
     ANTHROPIC_API_KEY      — Anthropic API key (required)
-    CLAUDE_MODEL_REPORT    — 모델 지정 (default: claude-sonnet-4-20250514)
+    CLAUDE_MODEL_REPORT    — 모델 지정 (default: claude-sonnet-4-6)
 
 Output:
     reports/md/regional/YYYY-MM-DD/nam.md
@@ -49,7 +49,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("d2c_regional_report")
 
-DEFAULT_MODEL = "claude-sonnet-4-20250514"
+DEFAULT_MODEL = "claude-sonnet-4-6"
 
 # ──────────────────────────────────────────────────────────────
 # Region Definitions
