@@ -1,0 +1,58 @@
+{
+  "date_key": "2026-12-07",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-05",
+  "regions": {
+    "nam": {
+      "name_ko": "북미",
+      "total_records": 173,
+      "chinese_brand_total": 33,
+      "countries": [
+        "US",
+        "CA"
+      ]
+    },
+    "eur": {
+      "name_ko": "유럽",
+      "total_records": 497,
+      "chinese_brand_total": 157,
+      "countries": [
+        "UK",
+        "DE",
+        "FR",
+        "IT",
+        "ES"
+      ]
+    },
+    "latam": {
+      "name_ko": "중남미",
+      "total_records": 173,
+      "chinese_brand_total": 51,
+      "countries": [
+        "BR",
+        "MX",
+        "CL"
+      ]
+    },
+    "asia": {
+      "name_ko": "아시아 태평양",
+      "total_records": 147,
+      "chinese_brand_total": 44,
+      "countries": [
+        "AU",
+        "TW",
+        "SG",
+        "TH"
+      ]
+    },
+    "mea": {
+      "name_ko": "중동·아프리카",
+      "total_records": 38,
+      "chinese_brand_total": 11,
+      "countries": [
+        "SA",
+        "EG"
+      ]
+    }
+  }
+}

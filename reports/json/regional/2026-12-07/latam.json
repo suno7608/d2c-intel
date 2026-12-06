@@ -1,0 +1,375 @@
+{
+  "region": "latam",
+  "region_name_ko": "중남미",
+  "region_name_en": "Latin America",
+  "countries": [
+    "BR",
+    "MX",
+    "CL"
+  ],
+  "total_records": 173,
+  "country_breakdown": {
+    "BR": 127,
+    "MX": 29,
+    "CL": 17
+  },
+  "product_breakdown": {
+    "TV": 49,
+    "Refrigerator": 54,
+    "Washing Machine": 39,
+    "Monitor": 28,
+    "LG gram": 3
+  },
+  "brand_breakdown": {
+    "LG": 96,
+    "TCL": 6,
+    "Samsung": 23,
+    "Hisense": 18,
+    "Midea": 22,
+    "Xiaomi": 1,
+    "Electrolux": 1,
+    "Haier": 5,
+    "Whirlpool": 1
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 58,
+    "Chinese Brand Threat Tracking": 68,
+    "Competitive Price & Positioning": 11,
+    "Consumer Sentiment": 36
+  },
+  "chinese_brand_total": 51,
+  "lg_total": 96,
+  "country_data": {
+    "BR": {
+      "total": 127,
+      "products": {
+        "TV": 33,
+        "Refrigerator": 42,
+        "Washing Machine": 27,
+        "Monitor": 22,
+        "LG gram": 3
+      },
+      "brands": {
+        "LG": 62,
+        "TCL": 6,
+        "Samsung": 23,
+        "Hisense": 12,
+        "Midea": 18,
+        "Xiaomi": 1,
+        "Electrolux": 1,
+        "Haier": 4
+      },
+      "chinese_count": 40,
+      "top_signals": [
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Por R$ 2.665: Smart TV 65\" TCL 4K UHD QLED 65T6C Google TV 2026 | Pelando",
+          "source": "pelando.com.br",
+          "source_url": "https://www.pelando.com.br/d/smart-tv-65-tcl-4k-uhd-qled-65t6c-google-tv-2026-a30f",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Por R$ 1.874: Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+ | Pelando",
+          "source": "pelando.com.br",
+          "source_url": "https://www.pelando.com.br/d/smart-tv-hisense-55-uhd-4k-qled-55q6qv-com-hdr10-a015",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "The 6 Best TVs of 2026 - RTINGS.com",
+          "source": "rtings.com",
+          "source_url": "https://www.rtings.com/tv/reviews/best/tvs-on-the-market",
+          "confidence": "high"
+        },
+        {
+          "brand": "Samsung",
+          "product": "Refrigerator",
+          "pillar": "Consumer Sentiment",
+          "value": "Por R$ 2.815: Geladeira Samsung Duplex RT42 Inox Bivolt 415L | Pelando",
+          "source": "pelando.com.br",
+          "source_url": "https://www.pelando.com.br/d/geladeira-samsung-duplex-rt42-inox-bivolt-415l-ddb3",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Monitor",
+          "pillar": "Retail Channel Promotions",
+          "value": "Por R$ 620: Monitor Gamer LG UltraGear 27 IPS 144Hz Full HD | Pelando",
+          "source": "pelando.com.br",
+          "source_url": "https://www.pelando.com.br/d/monitor-gamer-lg-ultragear-27-ips-144hz-full-hd-d363",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Monitor",
+          "pillar": "Competitive Price & Positioning",
+          "value": "The 6 Best 27-Inch Monitors of 2026 - RTINGS.com",
+          "source": "rtings.com",
+          "source_url": "https://www.rtings.com/monitor/reviews/best/by-size/27-inch",
+          "confidence": "high"
+        },
+        {
+          "brand": "Haier",
+          "product": "Refrigerator",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Por R$ 1.799: Smart TV 50\" Haier QLED 4K Google TV Dolby Atmos | Pelando",
+          "source": "pelando.com.br",
+          "source_url": "https://www.pelando.com.br/d/smart-tv-50-haier-qled-4k-google-tv-dolby-atmos-2a8c",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "TV OLED LG na Cyber Monday: preços de hoje (B, C e G)",
+          "source": "antihype.com.br",
+          "source_url": "https://antihype.com.br/c/hardware/tv-oled-lg-cyber-monday-2026-precos-c5-b5-g5/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG apresenta preços de ponta para seus displays OLED de gaming em promoção nesta Cyber Monday",
+          "source": "gamevaro.com",
+          "source_url": "https://gamevaro.com/pt/news/lg-apresenta-precos-de-ponta-para-seus-displays-oled-de-gaming-em-promocao-nesta",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG's 2026 C6 OLED TV is $710 off in 48 inches - Android Authority",
+          "source": "androidauthority.com",
+          "source_url": "https://www.androidauthority.com/lg-48-inch-c6-oled-tv-deal-3742211/",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "MX": {
+      "total": 29,
+      "products": {
+        "TV": 8,
+        "Refrigerator": 7,
+        "Washing Machine": 11,
+        "Monitor": 3
+      },
+      "brands": {
+        "LG": 22,
+        "Hisense": 1,
+        "Haier": 1,
+        "Midea": 4,
+        "Whirlpool": 1
+      },
+      "chinese_count": 6,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Parte de las devoluciones del Black Friday de El Corte Inglés vienen a parar a este outlet online. Y hay ofertas en teles, iPad y mucho más « SerNoticias.com.mx",
+          "source": "sernoticias.com.mx",
+          "source_url": "https://www.sernoticias.com.mx/2026/12/05/parte-de-las-devoluciones-del-black-friday-de-el-corte-ingles-vienen-a-parar-a-este-outlet-online-y-hay-ofertas-en-teles-ipad-y-mucho-mas/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Bodega Aurrera rebaja pantalla LG de 77 pulgadas con procesador α8 AI 4K Gen2 ¡Para vivir el cine en casa! | Radio Fórmula",
+          "source": "radioformula.com.mx",
+          "source_url": "https://www.radioformula.com.mx/estilo-de-vida/bodega-aurrera-rebaja-pantalla-lg-de-77-pulgadas-con-procesador-8-ai-4k-gen2-para-vivir-el-cine-en-casa-20261202-0117.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Amazon está rematando la pantalla perfecta para ver series y películas: LG OLED EVO C6 4K UHD de 55 pulgadas",
+          "source": "xataka.com.mx",
+          "source_url": "https://www.xataka.com.mx/seleccion/amazon-esta-rematando-pantalla-perfecta-para-ver-series-peliculas-lg-oled-evo-c6-4k-uhd-55-pulgadas",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Cupón LG México de 15% Comprobado en Octubre 2026",
+          "source": "tuscupones.com.mx",
+          "source_url": "https://tuscupones.com.mx/lg",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG busca arrasar esta Navidad con una rebaja agresiva en su Smart TV OLED55B6ELC de 55 pulgadas",
+          "source": "muyinteresante.okdiario.com",
+          "source_url": "https://muyinteresante.okdiario.com/bazar/lg-busca-arrasar-esta-navidad-con-una-rebaja-agresiva-en-su-smart-tv-oled55b6elc-de-55-pulgadas.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "La LG OLED G6 de 65 pulgadas deja el ofertón del Cyber Monday: llévatela por 1399 euros",
+          "source": "avpasion.com",
+          "source_url": "https://www.avpasion.com/lg-oled-g6-65-oferta-cyber-monday-1399-euros/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Coppel remata pantalla Hisense Dolby Vision de 75 pulgadas, para tener un cine en casa con su panel VA | Radio Fórmula",
+          "source": "radioformula.com.mx",
+          "source_url": "https://www.radioformula.com.mx/estilo-de-vida/coppel-remata-pantalla-hisense-dolby-vision-de-75-pulgadas-para-tener-un-cine-en-casa-con-su-panel-va-20261202-0009.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Los 5 Mejores Modelos De Hisense Pantallas",
+          "source": "web.espacio18.com.mx",
+          "source_url": "https://web.espacio18.com.mx/hogar-y-cocina/pantallas/hisense-pantallas/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Los 5 Mejores Modelos De Refrigeradores Lg Modelos",
+          "source": "web.espacio18.com.mx",
+          "source_url": "https://web.espacio18.com.mx/hogar-y-cocina/linea-blanca/refrigeradores-y-congeladores/refrigeradores/refrigeradores-lg-modelos/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Los 5 Mejores Modelos De Refrigeradores Lg En Walmart",
+          "source": "web.espacio18.com.mx",
+          "source_url": "https://web.espacio18.com.mx/hogar-y-cocina/linea-blanca/refrigeradores-y-congeladores/refrigeradores/refrigeradores-lg-en-walmart/",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "CL": {
+      "total": 17,
+      "products": {
+        "TV": 8,
+        "Refrigerator": 5,
+        "Washing Machine": 1,
+        "Monitor": 3
+      },
+      "brands": {
+        "LG": 12,
+        "Hisense": 5
+      },
+      "chinese_count": 5,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Nuevos LG Days de MediaMarkt tras el Black Friday con ofertas top en teles, monitores, barras de sonido y más — Xataka",
+          "source": "kiosknews.app",
+          "source_url": "https://kiosknews.app/article/45c585c8375b418c",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Un TV LG OLED din gama 2026 este astăzi la ofertă, cu un preț aproape la fel de bun ca cel de Black Friday",
+          "source": "revoblog.ro",
+          "source_url": "https://www.revoblog.ro/tv-lg-oled-2026-oferta-emag/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG’s budget OLED TV series could be getting a significant panel upgrade for 2027, according to this early listing | What Hi-Fi?",
+          "source": "whathifi.com",
+          "source_url": "https://www.whathifi.com/tv-home-cinema/televisions/lgs-budget-oled-tv-series-could-be-getting-a-significant-panel-upgrade-for-2027-according-to-this-early-listing",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Black Friday Hisense TV deals 2026 · BasketPrice",
+          "source": "basketprice.com",
+          "source_url": "https://www.basketprice.com/sale/hisense-tv",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "15 Best Cyber Monday Hisense TV Deals 2026: Up to 54% Off",
+          "source": "gagadget.com",
+          "source_url": "https://gagadget.com/en/736513-cyber-monday-hisense-tv-deals/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Save 44% on Hisense 40\" QD4SR Series Roku",
+          "source": "howtogeek.com",
+          "source_url": "https://www.howtogeek.com/get-43-off-hisenses-40-inch-qd4sr-series-hi-qled-roku-tv-and-upgrade-a-small-room/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense UR9S review: 2026's hottest RGB TV trend – for an incredible price | T3",
+          "source": "t3.com",
+          "source_url": "https://www.t3.com/tech/tvs/hisense-ur9s-review-rgb-tv",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "¡El nuevo Hisense RGB MiniLED con Dolby Vision 2 MAX es una locura por su precio! 😱 - YouTube",
+          "source": "youtube.com",
+          "source_url": "https://www.youtube.com/watch?v=Po2KDa5kcFM",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Electronics launches fresh-food refrigeration system, integrates 4 outdoor units - NOCUTNEWS",
+          "source": "en.nocutnews.co.kr",
+          "source_url": "https://en.nocutnews.co.kr/news/6614399",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Lidl tiene por solo 39,99 euros el ofertón del Black Friday 2026: esta freidora de aire Moulinex",
+          "source": "xatakahome.com",
+          "source_url": "https://www.xatakahome.com/seleccion/lidl-tiene-oferton-este-black-friday-66-descuento-solo-39-99-euros-te-llevas-esta-freidora-aire-moulinex",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "date_key": "2026-12-07",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-05"
+}

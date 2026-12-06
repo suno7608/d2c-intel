@@ -1,0 +1,155 @@
+{
+  "region": "mea",
+  "region_name_ko": "중동·아프리카",
+  "region_name_en": "Middle East & Africa",
+  "countries": [
+    "SA",
+    "EG"
+  ],
+  "total_records": 38,
+  "country_breakdown": {
+    "SA": 38
+  },
+  "product_breakdown": {
+    "TV": 9,
+    "Refrigerator": 8,
+    "Washing Machine": 10,
+    "Monitor": 10,
+    "LG gram": 1
+  },
+  "brand_breakdown": {
+    "LG": 26,
+    "Hisense": 6,
+    "Haier": 5,
+    "Samsung": 1
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 7,
+    "Chinese Brand Threat Tracking": 18,
+    "Competitive Price & Positioning": 10,
+    "Consumer Sentiment": 3
+  },
+  "chinese_brand_total": 11,
+  "lg_total": 26,
+  "country_data": {
+    "SA": {
+      "total": 38,
+      "products": {
+        "TV": 9,
+        "Refrigerator": 8,
+        "Washing Machine": 10,
+        "Monitor": 10,
+        "LG gram": 1
+      },
+      "brands": {
+        "LG": 26,
+        "Hisense": 6,
+        "Haier": 5,
+        "Samsung": 1
+      },
+      "chinese_count": 11,
+      "top_signals": [
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense TV Black Friday Deals: 75-Inch U7 Mini-LED for $998",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/black-friday-hisense-tv-deals/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Amazon.com: LG 28 Cu. Ft. Smart French Door Refrigerator with Dual Ice Maker, Door Cooling+, Wi-Fi Connectivity, and PrintProof Black Stainless Steel Finish : Appliances",
+          "source": "us.amazon.com",
+          "source_url": "https://us.amazon.com/LG-LRFS28XBD-French-Door-Refrigerator/dp/B0DWJZMPVL",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "LOGIK L712WM26 7 kg 1200 Spin Washing Machine - White | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/logik-l712wm26-7-kg-1200-spin-washing-machine-white-5054347",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Monitor",
+          "pillar": "Retail Channel Promotions",
+          "value": "Cyber Monday 2026 monitor deals: Fantastic savings still live on Samsung, LG and Alienware monitors, for working and gaming | TechRadar",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/seasonal-sales/cyber-monday-2026-monitor-deals",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "65 Inch TVs Deals & More | Walmart - Walmart.com",
+          "source": "walmart.com",
+          "source_url": "https://www.walmart.com/browse/electronics/65-inch-tvs/3944_1060825_2489948_3421074",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Cyber Monday TV deals: Samsung, LG, Hisense and more at some of the lowest prices we've seen this year",
+          "source": "tech.yahoo.com",
+          "source_url": "https://tech.yahoo.com/deals/breaking-news/article/cyber-monday-tv-deals-samsung-lg-hisense-and-more-at-some-of-the-lowest-prices-weve-seen-this-year-210522914.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "This 100-Inch 4K TV Is $700 Off At Costco Right Now For Cyber Monday - BGR",
+          "source": "bgr.com",
+          "source_url": "https://www.bgr.com/2331312/hisense-100in-4k-tv-deal-costco-cyber-monday-2026/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "This TV is $2,500 off for Cyber Week, and it may be the best deal of the season",
+          "source": "foxnews.com",
+          "source_url": "https://www.foxnews.com/deals/hisense-tv-black-friday-cyber-monay-deal",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Santa wants this 65-inch Hisense 4K Roku TV under your Christmas tree — it’s under $230 at Walmart",
+          "source": "tech.yahoo.com",
+          "source_url": "https://tech.yahoo.com/home-entertainment/tvs/deals/articles/santa-wants-65-inch-hisense-174937957.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Save Up to $1,100 Off the 2026 65\" Hisense UR8 RGB Mini-LED TVs for Black Friday, One of the Best TVs You Can Get for Console Gaming",
+          "source": "ign.com",
+          "source_url": "https://www.ign.com/articles/hisense-ur8-rgb-mini-led-tv-deal-black-friday-sale-2026",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "EG": {
+      "total": 0,
+      "products": {},
+      "brands": {},
+      "chinese_count": 0,
+      "top_signals": []
+    }
+  },
+  "date_key": "2026-12-07",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-05"
+}

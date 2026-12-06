@@ -1,0 +1,262 @@
+{
+  "region": "nam",
+  "region_name_ko": "북미",
+  "region_name_en": "North America",
+  "countries": [
+    "US",
+    "CA"
+  ],
+  "total_records": 173,
+  "country_breakdown": {
+    "US": 146,
+    "CA": 27
+  },
+  "product_breakdown": {
+    "TV": 48,
+    "Refrigerator": 40,
+    "Washing Machine": 29,
+    "Monitor": 33,
+    "LG gram": 23
+  },
+  "brand_breakdown": {
+    "LG": 136,
+    "TCL": 13,
+    "Samsung": 4,
+    "Haier": 6,
+    "Midea": 13,
+    "Hisense": 1
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 56,
+    "Competitive Price & Positioning": 37,
+    "Chinese Brand Threat Tracking": 39,
+    "Consumer Sentiment": 41
+  },
+  "chinese_brand_total": 33,
+  "lg_total": 136,
+  "country_data": {
+    "US": {
+      "total": 146,
+      "products": {
+        "TV": 40,
+        "Refrigerator": 33,
+        "Washing Machine": 20,
+        "Monitor": 32,
+        "LG gram": 21
+      },
+      "brands": {
+        "LG": 124,
+        "TCL": 11,
+        "Samsung": 4,
+        "Haier": 1,
+        "Midea": 6
+      },
+      "chinese_count": 18,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Best Black Friday OLED TV Deals: Up to $1,500 Off Sony, LG and More",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/deals/oled-tv-black-friday-deals-2026/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Best Buy OLED TV Black Friday Deals: Up to 57% Off LG, Samsung",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/best-buy-black-friday-oled-tv-deals/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "The 5 Best 55-Inch TVs of 2026 - RTINGS.com",
+          "source": "rtings.com",
+          "source_url": "https://www.rtings.com/tv/reviews/best/by-size/55-inch",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Best 65-Inch TVs of 2026 - CNET",
+          "source": "cnet.com",
+          "source_url": "https://www.cnet.com/tech/home-entertainment/best-65-inch-tv/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "I’m a TV expert, and here are the best TVs you can buy today for every budget",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/news/best-tv",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "Best refrigerator sales and deals in December 2026 | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/deals/best-refrigerator-sales",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Promo Codes: 20% Off in December 2026",
+          "source": "daily.slickdeals.net",
+          "source_url": "https://daily.slickdeals.net/stores/lg-promo-codes/",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "The 6 Best Refrigerators of 2026 - RTINGS.com",
+          "source": "rtings.com",
+          "source_url": "https://www.rtings.com/refrigerator/reviews/best/refrigerators",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Consumer Sentiment",
+          "value": "Ribbenas French Door Fridge @ IKEA $749 - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/987432",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Monitor",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 27GM950B-B 27\" LG UltraGear evo GM9 Gaming Monitor, 5K Hyper Mini LED, Dual Mode 160-330Hz refresh, Black - With BLC | Hotukdeals",
+          "source": "hotukdeals.com",
+          "source_url": "https://www.hotukdeals.com/deals/lg-27gm950b-b-27-lg-ultragear-evo-gm9-gaming-monitor-5k-hyper-mini-led-dual-mode-160-330hz-refresh-black-with-blc-5056413",
+          "confidence": "high"
+        }
+      ]
+    },
+    "CA": {
+      "total": 27,
+      "products": {
+        "TV": 8,
+        "Refrigerator": 7,
+        "Washing Machine": 9,
+        "Monitor": 1,
+        "LG gram": 2
+      },
+      "brands": {
+        "LG": 12,
+        "TCL": 2,
+        "Hisense": 1,
+        "Haier": 5,
+        "Midea": 7
+      },
+      "chinese_count": 15,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "[Amazon.ca] 83\" LG b5 OLED 2500$ - RedFlagDeals.com Forums",
+          "source": "forums.redflagdeals.com",
+          "source_url": "https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Get a free XBOX controller with an LG 55-inch QNED8M TV and start cloud gaming",
+          "source": "blog.bestbuy.ca",
+          "source_url": "https://blog.bestbuy.ca/tv-audio-home-theatre/televisions/xbox-cloud-gaming-lg-tv",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "LG 77\" Class - OLEDB6E Series - 4K UHD OLED TV | Costco",
+          "source": "costco.ca",
+          "source_url": "https://www.costco.ca/p/-/lg-77-class-oledb6e-series-4k-uhd-oled-tv/4000449974",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Bigger TVs Bring Bigger Immersion—and Bigger Problems - Artiverse",
+          "source": "artiverse.ca",
+          "source_url": "https://www.artiverse.ca/bigger-tvs-bring-bigger-immersionand-bigger-problems/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Consumer Sentiment",
+          "value": "LG 65\" Class - OLEDC6 Series - 4K UHD OLED TV | Costco",
+          "source": "costco.ca",
+          "source_url": "https://www.costco.ca/p/-/lg-65-class-oledc6-series-4k-uhd-oled-tv/4000449945",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Competitive Price & Positioning",
+          "value": "LG LDNPM654D dishwasher | 16 place settings",
+          "source": "electraappliances.ca",
+          "source_url": "https://electraappliances.ca/product/lg-ldnpm654d-dishwasher/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Competitive Price & Positioning",
+          "value": "Best Refrigerator in India (2026): Best Picks + Finder",
+          "source": "geekman.in",
+          "source_url": "https://www.geekman.in/best-refrigerator-in-india/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 4.5 cu. ft. Stackable Front Load Washer & 7.4 cu. ft. Electric Dryer Set: $1,398 in cart",
+          "source": "dealnews.com",
+          "source_url": "https://www.dealnews.com/LG-4-5-cu-ft-Stackable-Front-Load-Washer-7-4-cu-ft-Electric-Dryer-Set-for-1-398-in-cart-free-delivery/22438370.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Washing Machine",
+          "pillar": "Consumer Sentiment",
+          "value": "Lambton College projects another deficit as enrolment pressures continue – The Sarnia Journal",
+          "source": "thesarniajournal.ca",
+          "source_url": "https://www.thesarniajournal.ca/news/lambton-college-projects-another-deficit-as-enrolment-pressures-continue",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "Monitor",
+          "pillar": "Consumer Sentiment",
+          "value": "Channel 7 Independent Media | Independent Media. Independent Voice. | Vancouver, BC",
+          "source": "channel7media.ca",
+          "source_url": "https://channel7media.ca/",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "date_key": "2026-12-07",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-05"
+}

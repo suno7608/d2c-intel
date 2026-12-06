@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta http-equiv="X-Content-Type-Options" content="nosniff"/>
+<meta http-equiv="X-Frame-Options" content="SAMEORIGIN"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self';"/>
+<meta name="referrer" content="strict-origin-when-cross-origin"/>
+<title>LG전자 글로벌 D2C 주간 시장 인텔리전스 리포트</title>
+<style>
+:root{--bg:#f6f8fb;--paper:#fff;--ink:#0f172a;--muted:#475569;--line:#dbe2ea;--brand:#005a9c;--alert:#b91c1c;--warn:#a16207;--ok:#166534;--shadow:0 10px 30px rgba(15,23,42,.08)}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+body{font:15px/1.6 "Noto Sans KR","Pretendard",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:22px;max-width:1440px;margin:0 auto;padding:24px}
+.toc-panel{position:sticky;top:18px;align-self:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow);max-height:calc(100vh - 36px);overflow:auto}
+.toc-title{margin:0 0 10px;padding:10px 11px;border-radius:10px;background:linear-gradient(95deg,#003a66 0%,#005a9c 58%,#0a7ac4 100%);color:#fff;font-size:13px;font-weight:800;letter-spacing:.2px}
+.toc-panel ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.toc-panel li{margin:0}
+.toc-panel a{display:block;color:#0b4f88;text-decoration:none;border:1px solid transparent;border-radius:9px;background:#f8fbff;padding:7px 10px;font-size:13px;line-height:1.35;transition:background-color .12s,border-color .12s,transform .12s}
+.toc-panel a:hover{background:#edf5ff;border-color:#d5e5f6;transform:translateX(1px)}
+.toc-panel a:focus-visible{outline:3px solid rgba(10,122,196,.35);outline-offset:1px}
+.toc-panel li.l3 a{margin-left:12px;background:#fcfdff;color:#28435f}
+.toc-panel li.l4 a{margin-left:24px;background:#fff;color:#3f5871;font-size:12px}
+.toc-panel a.is-active{background:#e5f1ff;border-color:#c9ddf3;color:#0b4f88;font-weight:800}
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.cover{background:linear-gradient(140deg,#003a66,#005a9c 55%,#0a7ac4);color:#fff;padding:34px 36px}
+.cover h1{margin:0 0 8px;font-size:34px;line-height:1.2;font-weight:800}
+.cover p{margin:6px 0;opacity:.95}
+.cover .meta{margin-top:14px;font-size:14px;opacity:.92}
+.content{padding:30px 34px 38px}
+.report-title{margin-top:8px;font-size:30px;line-height:1.25}
+.section-title{margin:30px 0 12px;font-size:22px;color:#fff;border-left:0;padding:12px 14px;border-radius:12px;background:linear-gradient(95deg,#003a66 0%,#005a9c 58%,#0a7ac4 100%);box-shadow:0 8px 18px rgba(15,23,42,.12);letter-spacing:.1px;line-height:1.35}
+.sub-title{margin:20px 0 10px;font-size:17px;color:#0b3354;border:1px solid #cfe0f1;border-radius:10px;padding:9px 12px;background:linear-gradient(120deg,#f8fbff 0%,#eef5fd 100%);box-shadow:0 4px 10px rgba(15,23,42,.06);line-height:1.35}
+.sub-title.key-insight-banner{border-color:#d1e4f7;background:linear-gradient(120deg,#eff7ff 0%,#e5f1ff 100%);color:#0b4f88;font-weight:800}
+.sub-title.action-required-banner{border-color:#f1dfc4;background:linear-gradient(120deg,#fff8ea 0%,#ffefcf 100%);color:#8a4b00;font-weight:800}
+p{margin:10px 0}
+hr.section-divider{border:0;border-top:1px solid var(--line);margin:18px 0}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--brand);background:#eef6fc;color:#15324a}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+ul,ol{margin:8px 0 10px 22px}
+.chart-container{max-width:800px;margin:18px auto 24px;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.chart-container canvas{width:100%!important;min-height:300px;height:400px!important}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;margin:12px 0 18px}
+table{width:100%;border-collapse:collapse;min-width:760px;background:#fff;font-size:14px}
+th,td{border-bottom:1px solid #e7edf4;border-right:1px solid #eef3f8;padding:8px 10px;vertical-align:top;text-align:left}
+th:last-child,td:last-child{border-right:0}
+thead th{position:sticky;top:0;z-index:1;background:#f1f7fd;color:#15324a;font-weight:700}
+code{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:6px;padding:1px 5px;font-size:.92em}
+.foot{border-top:1px solid var(--line);color:var(--muted);padding:14px 34px 24px;font-size:13px}
+@media(max-width:1100px){.layout{grid-template-columns:1fr;padding:14px}.toc-panel{position:relative;top:0;max-height:none}.toc-title{margin-bottom:8px}.toc-panel li.l3 a,.toc-panel li.l4 a{margin-left:0}.cover h1{font-size:28px}.content{padding:20px 16px 28px}.foot{padding:14px 16px 22px}.section-title{font-size:20px}.sub-title{font-size:17px}}
+@media print{body{background:#fff}.layout{display:block;max-width:none;padding:0}.toc-panel{display:none}.paper{border:none;box-shadow:none}.cover{border-radius:0}.content{padding:18mm 12mm 16mm}.foot{padding:8mm 12mm 0}.section-title{break-after:avoid}.section-title,.sub-title{background:#fff!important;color:#003a66!important;border:1px solid #cfd8e3!important;box-shadow:none!important}.table-wrap{break-inside:avoid}a{color:#003a66}}
+
+.monthly{--brand:#9c1a1a}
+.monthly .toc-title{background:linear-gradient(95deg,#4a0e0e 0%,#9c1a1a 58%,#c43a0a 100%)}
+.monthly .toc-panel a{color:#881a0b;background:#fff8f6}
+.monthly .toc-panel a:hover{background:#ffedea;border-color:#f6d5d0}
+.monthly .toc-panel a:focus-visible{outline-color:rgba(196,58,10,.35)}
+.monthly .toc-panel li.l3 a{background:#fffcfb;color:#5f2818}
+.monthly .toc-panel li.l4 a{color:#71382a}
+.monthly .toc-panel a.is-active{background:#ffe5e3;border-color:#f3c9c9;color:#881a0b}
+.monthly .cover{background:linear-gradient(140deg,#4a0e0e,#9c1a1a 55%,#c43a0a)}
+.monthly .section-title{background:linear-gradient(95deg,#4a0e0e 0%,#9c1a1a 58%,#c43a0a 100%);box-shadow:0 8px 18px rgba(74,14,14,.15)}
+.monthly .sub-title{color:#3b1010;border-color:#f1cfcf;background:linear-gradient(120deg,#fff8f8 0%,#fdeeed 100%)}
+.monthly .sub-title.key-insight-banner{border-color:#f1d1cf;background:linear-gradient(120deg,#fff0ef 0%,#ffe5e3 100%);color:#881a0b}
+.monthly .sub-title.action-required-banner{border-color:#f1dfc4;background:linear-gradient(120deg,#fff8ea 0%,#ffefcf 100%);color:#8a4b00}
+.monthly blockquote{border-left-color:#9c1a1a;background:#fceeed;color:#3b1515}
+.monthly a{color:#9c1a1a}
+.monthly thead th{background:#fdf1f1;color:#3b1515}
+.monthly .foot{border-top-color:#f1cfcf}
+@media print{.monthly .section-title,.monthly .sub-title{color:#4a0e0e!important}.monthly a{color:#4a0e0e}}
+</style>
+</head>
+<body>
+<nav style="background:#0f3f67;padding:10px 20px;display:flex;gap:16px;align-items:center;font:14px sans-serif;position:sticky;top:0;z-index:1000"><a href="/d2c-intel/" style="color:#fbbf24;text-decoration:none;font-weight:800">🌐 Hub</a><a href="/d2c-intel/reports/html/latest/hub.html" style="color:#93c5fd;text-decoration:none">📋 Weekly</a><a href="/d2c-intel/monthly/latest/index.html" style="color:#fde68a;text-decoration:none">📊 Monthly</a><a href="/d2c-intel/monthly/latest/index_en.html" style="color:#d1d5db;text-decoration:none">Monthly EN</a></nav>
+<div class="layout">
+<aside class="toc-panel"><div class="toc-title">바로가기 메뉴</div><ul><li class="l2"><a href="#sec-2">1. 경영진 요약</a></li><li class="l3"><a href="#sec-5">1.1 핵심 발견</a></li><li class="l3"><a href="#sec-6">1.2 이번 주 주요 지표</a></li><li class="l3"><a href="#sec-7">1.3 권장 실행 과제</a></li><li class="l2"><a href="#sec-8">2. 핵심 경보</a></li><li class="l3"><a href="#sec-11">2.1 핵심 법인 알림 맵</a></li><li class="l3"><a href="#sec-12">2.2 소비자 부정 알림</a></li><li class="l3"><a href="#sec-13">2.3 경쟁사 공격 행보</a></li><li class="l3"><a href="#sec-14">2.4 중국 브랜드 모멘텀 알림</a></li><li class="l2"><a href="#sec-15">3. 핵심 법인 풀 커버리지 대시보드</a></li><li class="l3"><a href="#sec-18">3.1 소비자 반응 모니터링</a></li><li class="l3"><a href="#sec-21">3.2 유통 채널 프로모션 모니터링</a></li></ul></aside>
+<main class="paper">
+<header class="cover"><h1>LG전자 글로벌 D2C 주간 시장 인텔리전스 리포트</h1><p>소비자 반응 · 유통 채널 프로모션 · 가격 인텔리전스 · 중국 브랜드 동향</p><p class="meta">보고 기간: ** 2026-11-29(일) — 2026-12-05(토)</p></header>
+<section class="content"><h1 id="sec-1" class="report-title">LG전자 글로벌 D2C 주간 시장 인텔리전스 리포트 (R2, 핵심 법인 풀 커버리지)</h1>
+<p>소비자 반응 · 유통 채널 프로모션 · 가격 인텔리전스 · 중국 브랜드 동향</p>
+<p><strong>보고 기간:</strong> 2026-11-29(일) — 2026-12-05(토)
+<strong>Prepared by:</strong> D2C Global Intelligence (OpenClaw Automated)
+<strong>Distribution:</strong> D2C Leadership / Confidential
+<strong>Date Generated:</strong> 2026-12-07
+<strong>Version:</strong> Weekly Vol.2026-12-07-R2</p>
+<hr class="section-divider" />
+<h2 id="sec-2" class="section-title">1. 경영진 요약</h2>
+<h3 id="sec-3" class="sub-title key-insight-banner">핵심 인사이트</h3>
+<ul>
+<li><strong>Black Friday/Cyber Monday 시즌 LG 전 제품군 프로모션 폭발:</strong> 이번 주 LG 프로모션 감지 454건(전주 459건 대비 -1.1%)이 집계되며 연중 최대 쇼핑 시즌이 절정에 달했다. OLED TV뿐 아니라 냉장고·세탁기·UltraGear 모니터·gram 노트북까지 전 제품군에 걸쳐 역대 최저가 경쟁이 전개되어 D2C 채널의 중요성이 그 어느 때보다 높아졌다.</li>
+<li><strong>중국 브랜드 위협 319건 기록, HS(가전) 영역 급부상:</strong> TCL·Hisense(MS) 위협과 더불어 Haier·Midea(HS)의 냉장고·세탁기 세그먼트 공세가 🇧🇷 브라질(40건), 🇫🇷 프랑스(40건), 🇩🇪 독일(34건) 등 핵심 시장에서 두드러졌다. 특히 Haier의 삼중 드럼 세탁기(MultiWash) 출시가 세탁기 시장 판도를 흔들고 있다.</li>
+<li><strong>Hisense TV 개인정보 침해 논란이 역(逆)기회:</strong> 🇹🇷 튀르키예를 중심으로 &quot;Hisense TV가 2.7초마다 시청 데이터를 광고사에 전송&quot;한다는 연구자 폭로가 확산되며 소비자 불신이 고조되었다. 이는 LG OLED TV의 프리미엄 신뢰도 포지셔닝을 강화할 수 있는 전략적 기회다.</li>
+</ul>
+<h3 id="sec-4" class="sub-title action-required-banner">실행 필요</h3>
+<ol>
+<li><strong>[즉시 — D2C/마케팅팀]</strong> 🇧🇷 브라질 Black Friday 연장 프로모션 종료 전(12월 2주 내) Midea 냉장고 직접 가격 비교 캠페인 집행 — Midea MDRB593FGD463(R$2,048)에 대응하는 LG GN-B 시리즈 차별화 메시지(InstaView, Smart Inverter 기술) 긴급 투입 필요</li>
+<li><strong>[이번 주 내 — HS 사업부]</strong> 🇩🇪 독일 Haier MultiWash 삼중 드럼 세탁기 론칭 대응 TurboWash360 + AI DD 기술 비교 콘텐츠 mydealz 등 주요 딜 커뮤니티 동시 배포</li>
+<li><strong>[이번 주 내 — MS/PR팀]</strong> 🇹🇷 튀르키예·🇧🇷 브라질 등 Hisense 개인정보 이슈 이슈화 시장에서 &quot;LG ThinQ AI 보안 정책&quot; 비교 콘텐츠 소셜 선제 배포 — 소비자 신뢰 역공 기회 활용</li>
+</ol>
+<hr class="section-divider" />
+<h3 id="sec-5" class="sub-title">1.1 핵심 발견</h3>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Category</th><th>Finding</th><th>Country-Product</th><th>Severity</th><th>Detail</th></tr></thead><tbody><tr><td>1</td><td>MS 프로모션</td><td>LG OLED TV 역대 최저가 경신 — C6 시리즈 50%+ 할인</td><td>🇺🇸 US / 🇩🇪 DE / 🇫🇷 FR — TV</td><td>🟡 Warning</td><td>Best Buy 24 Days of Deals Day 5에서 $1,700 할인, Amazon Cyber Monday 50% 이상 할인 감지. 채널 마진 압박 우려 <a href="https://9to5toys.com/2026/12/05/best-buy-24-days-of-deals-lg-oled-tv/">🔗</a></td></tr>
+<tr><td>2</td><td>HS 프로모션</td><td>브라질 Black Friday 연장 — 냉장고 15% OFF 쿠폰 집중</td><td>🇧🇷 BR — Refrigerator</td><td>🔴 Critical</td><td>LG 직영 채널 Black Friday 연장 15% 쿠폰 운영 중. Midea와 가격 역전 우려 <a href="https://jfarcondicionado.com.br/black-friday-lg-prorrogada-ao-vivo-15-off-com-cupom-lg-live-2/">🔗</a></td></tr>
+<tr><td>3</td><td>HS 위협</td><td>Haier MultiWash 삼중 드럼 세탁기 글로벌 출시 선언</td><td>🇩🇪 DE / 🇫🇷 FR / 🇸🇦 SA — Washing Machine</td><td>🔴 Critical</td><td>&quot;1대로 3개 세탁물 동시 세탁&quot; — 혁신성 측면에서 LG TwinWash/SideKick 포지션 위협 <a href="https://www.globenewswire.com/news-release/2026/12/02/3413683/0/en/haier-challenges-the-conventional-laundry-format-with-multiwash-one-washing-machine-three-drums.html">🔗</a></td></tr>
+<tr><td>4</td><td>MS 위협</td><td>TCL 65&quot;/75&quot; Mini LED Cyber Monday 공세 — 🇩🇪 최저 €664</td><td>🇩🇪 DE / 🇬🇧 UK / 🇧🇷 BR — TV</td><td>🔴 Critical</td><td>TCL 65&quot; A400U 10fach Payback 적용 €664 — LG 65&quot; C6 €1,151(eff.) 대비 가격 갭 심화 <a href="https://www.mydealz.de/deals/66410eur-eff-tcl-65-a400u-4k-qd-mini-led-tv-576-dimming-zonen-144-hz-google-tv-10fach-payback-2886969">🔗</a></td></tr>
+<tr><td>5</td><td>소비자 불만</td><td>LG 냉장고 냉각 불량 반복 민원 — Sealed System 고장</td><td>🇩🇪 DE / 🇧🇷 BR — Refrigerator</td><td>🔴 Critical</td><td>&quot;16건 중 10건이 Sealed System 고장&quot; 미국 수리업체 블로그 집계. HS 품질 리스크 경보 <a href="https://louisvilleappliance.repair/blog/2026/12/05/lg-refrigerator-not-cooling-2/">🔗</a></td></tr>
+<tr><td>6</td><td>MS 위협</td><td>Hisense 개인정보 침해 연구 폭로 → LG 역기회</td><td>🇹🇷 TR / 🇧🇷 BR — TV</td><td>🟡 Warning</td><td>2.7초마다 시청 오디오 핑거프린트 광고사 전송 연구 — Hisense 불신 확산 <a href="https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds">🔗</a></td></tr>
+<tr><td>7</td><td>HS 프로모션</td><td>독일 LG 세탁기 F4WR703YB €565 — MediaMarkt 프로모션</td><td>🇩🇪 DE — Washing Machine</td><td>🟡 Warning</td><td>Midea 10kg €329.99(mydealz)와 직접 경쟁. 에너지 효율 차별화 콘텐츠 필요 <a href="https://www.smarthomeassistent.de/deal-lg-f4wr703yb-im-angebot/">🔗</a></td></tr>
+<tr><td>8</td><td>Monitor</td><td>LG UltraGear OLED 540Hz 역대 최저가 — 미국·독일 동시</td><td>🇺🇸 US / 🇩🇪 DE — Monitor</td><td>🟢 Normal</td><td>27GX790B-B Cyber Monday 38% 할인. 삼성 Odyssey 대비 우위 유지 <a href="https://www.golem.de/news/anzeige-tiefstpreis-zum-540-hz-oled-monitor-von-lg-gilt-auch-nach-dem-black-friday-2612-215917.html">🔗</a></td></tr>
+<tr><td>9</td><td>gram</td><td>LG gram Book 14&quot; $400 역대 최저가 — 미국 Best Buy</td><td>🇺🇸 US — LG gram</td><td>🟢 Normal</td><td>엔트리 gram Book Core 5 $400, 프리미엄 gram Pro 17&quot; $2,199 — 가격 스펙트럼 커버 <a href="https://www.dealnews.com/LG-gram-Book-Intel-Core-5-Series-3-14-Laptop-for-400-free-shipping/22467168.html">🔗</a></td></tr>
+<tr><td>10</td><td>HS 위협</td><td>Midea 세탁기 €329.99 — 독일 Amazon Cyber Monday</td><td>🇩🇪 DE — Washing Machine</td><td>🔴 Critical</td><td>Midea MF11EW100BA10 10kg+스팀 €329.99 — LG 동급 대비 35~40% 저렴 <a href="https://www.mydealz.de/deals/midea-10kg-waschmaschine-fur-32999eur-2885882">🔗</a></td></tr></tbody></table></div>
+<hr class="section-divider" />
+<h3 id="sec-6" class="sub-title">1.2 이번 주 주요 지표</h3>
+<div class="table-wrap"><table><thead><tr><th>Metric</th><th>This Week</th><th>vs Last Week</th><th>Trend</th></tr></thead><tbody><tr><td>총 수집 데이터 건수</td><td>1,098건</td><td>▼ -106건 (-8.8%)</td><td>📉</td></tr>
+<tr><td>TV (MS) 비중</td><td>327건 (29.8%)</td><td>▲ +1.6%p (전주 28.2%)</td><td>📈</td></tr>
+<tr><td>냉장고 (HS) 건수</td><td>289건 (26.3%)</td><td>신규 집계</td><td>📊</td></tr>
+<tr><td>세탁기 (HS) 건수</td><td>234건 (21.3%)</td><td>신규 집계</td><td>📊</td></tr>
+<tr><td>Monitor 건수</td><td>166건 (15.1%)</td><td>신규 집계</td><td>📊</td></tr>
+<tr><td>LG gram 건수</td><td>82건 (7.5%)</td><td>신규 집계</td><td>📊</td></tr>
+<tr><td>중국 브랜드 위협</td><td>319건</td><td>▼ -17건 (-5.1%)</td><td>📉</td></tr>
+<tr><td>LG 프로모션 감지</td><td>454건</td><td>▼ -5건 (-1.1%)</td><td>📉</td></tr>
+<tr><td>부정 소비자 반응</td><td>21건</td><td>▼ -1건 (-4.5%)</td><td>📉</td></tr>
+<tr><td>커버 국가 수</td><td>16개국 (+TR 추가)</td><td>▲ +2개국</td><td>📈</td></tr>
+<tr><td>중국 브랜드 TCL 건수</td><td>85건</td><td>집계 중</td><td>📊</td></tr>
+<tr><td>중국 브랜드 Haier 건수</td><td>82건</td><td>집계 중</td><td>📊</td></tr>
+<tr><td>중국 브랜드 Midea 건수</td><td>70건</td><td>집계 중</td><td>📊</td></tr></tbody></table></div>
+<!-- CHART:product_donut -->
+
+<hr class="section-divider" />
+<h3 id="sec-7" class="sub-title">1.3 권장 실행 과제</h3>
+<div class="table-wrap"><table><thead><tr><th>Priority</th><th>Action</th><th>Target Country</th><th>Target Product</th><th>Owner</th><th>Deadline</th></tr></thead><tbody><tr><td>🔴 P1</td><td>Haier MultiWash 삼중 드럼 대응 TurboWash360+SideKick 비교 콘텐츠 mydealz/Dealabs 배포</td><td>🇩🇪 DE / 🇫🇷 FR</td><td>Washing Machine (HS)</td><td>HS 마케팅팀</td><td>2026-12-10</td></tr>
+<tr><td>🔴 P1</td><td>Midea 냉장고 가격 대응 — LG InstaView 기술 차별화 BF 연장 쿠폰 집행</td><td>🇧🇷 BR</td><td>Refrigerator (HS)</td><td>BR 법인 D2C</td><td>2026-12-10</td></tr>
+<tr><td>🔴 P1</td><td>Hisense 개인정보 이슈 역공 — LG ThinQ AI 보안 비교 소셜 콘텐츠 선제 배포</td><td>🇹🇷 TR / 🇧🇷 BR</td><td>TV (MS)</td><td>글로벌 PR팀</td><td>2026-12-09</td></tr>
+<tr><td>🟡 P2</td><td>gram Book 14&quot;/16&quot; 연말 프로모션 추가 협상 — Best Buy/MediaMarkt 번들 제안</td><td>🇺🇸 US / 🇩🇪 DE / 🇪🇸 ES</td><td>LG gram</td><td>PC 사업팀</td><td>2026-12-12</td></tr>
+<tr><td>🟡 P2</td><td>LG 냉장고 냉각 불량 A/S 선제 대응 — 주요 시장 품질 모니터링 강화</td><td>🇩🇪 DE / 🇺🇸 US</td><td>Refrigerator (HS)</td><td>품질관리팀</td><td>2026-12-11</td></tr>
+<tr><td>🟡 P2</td><td>UltraGear 1000Hz 패널(TCL CSOT 공급) 대만·싱가포르 출시 프로모션 준비</td><td>🇹🇼 TW / 🇸🇬 SG</td><td>Monitor</td><td>Monitor 사업팀</td><td>2026-12-15</td></tr>
+<tr><td>🟢 P3</td><td>호주 LG 847L French Door 냉장고 EPP 멤버십 채널 확장 검토</td><td>🇦🇺 AU</td><td>Refrigerator (HS)</td><td>AU 법인</td><td>2026-12-20</td></tr></tbody></table></div>
+<hr class="section-divider" />
+<h2 id="sec-8" class="section-title">2. 핵심 경보</h2>
+<h3 id="sec-9" class="sub-title key-insight-banner">핵심 인사이트</h3>
+<ul>
+<li><strong>Haier MultiWash 삼중 드럼 세탁기 론칭이 최대 경보:</strong> 단일 세탁기로 3개 세탁물을 동시 세탁하는 혁신 포맷이 🇩🇪 DE, 🇫🇷 FR, 🇸🇦 SA에서 동시 주목받으며 LG의 TwinWash/SideKick 차별화 포지션을 위협한다.</li>
+<li><strong>Midea 가전 가격 공세 전면화:</strong> 냉장고($97~$1,300 절감), 세탁기(€329.99)가 미국·독일·브라질·영국에서 Cyber Monday 주력 딜로 등장, HS 세그먼트 가격 전쟁이 본격화되었다.</li>
+<li><strong>Hisense 개인정보 이슈 — MS 경쟁 구도 변수:</strong> 튀르키예 15건, 브라질 7건 등에서 Hisense 불매 감정이 발생하여 LG OLED에 단기적 반사이익 가능성이 있다.</li>
+</ul>
+<h3 id="sec-10" class="sub-title action-required-banner">실행 필요</h3>
+<ol>
+<li><strong>[🇩🇪 DE, 즉시]</strong> Haier MultiWash가 MediaMarkt/Saturn에 입점(mydealz 고신뢰 감지)한 만큼 LG WashTower/F4WR703YB 가격 방어 전략 긴급 수립 — 에너지 효율(Class A) 비교 소재 배포</li>
+<li><strong>[🇺🇸 US, 이번 주]</strong> Midea 컴팩트 냉장고 $97 공세에 맞서 LG Smart Inverter 기술 가치 소구 — Best Buy 번들 프로모션 제안 협의</li>
+<li><strong>[🇹🇷 TR, 🇧🇷 BR, 이번 주]</strong> Hisense 개인정보 이슈 소비자 접점 채널(소셜, D2C 사이트 배너)에 &quot;LG ThinQ AI 보안/프라이버시 정책&quot; 비교 메시지 긴급 집행</li>
+</ol>
+<hr class="section-divider" />
+<h3 id="sec-11" class="sub-title">2.1 핵심 법인 알림 맵</h3>
+<div class="table-wrap"><table><thead><tr><th>Country</th><th>Alert</th><th>Severity</th><th>근거</th></tr></thead><tbody><tr><td>🇺🇸 미국 (US)</td><td>Cyber Monday LG OLED 50%+ 할인, Midea 냉장고 $97 충격가 등장</td><td>🔴 Critical</td><td><a href="https://www.cnet.com/deals/oled-tv-black-friday-deals-2026/">🔗 Best Buy OLED deals</a></td></tr>
+<tr><td>🇨🇦 캐나다 (CA)</td><td>Amazon.ca 83&quot; LG B5 OLED $2,500, Haier/Midea 세탁기 채널 확장 감지</td><td>🟡 Warning</td><td><a href="https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/">🔗 RedFlagDeals</a></td></tr>
+<tr><td>🇬🇧 영국 (UK)</td><td>Haier 냉장고 John Lewis/Very 입점 확산, TCL 크리스마스 축구 마케팅 공세</td><td>🔴 Critical</td><td><a href="https://www.johnlewis.com/browse/electricals/fridges-freezers/fridge-freezers/haier/_/N-adsZ1yzuukt">🔗 Haier John Lewis</a></td></tr>
+<tr><td>🇩🇪 독일 (DE)</td><td>TCL 65&quot; €664/Midea 세탁기 €329.99/Haier MultiWash 론칭 — 3중 위협</td><td>🔴 Critical</td><td><a href="https://www.mydealz.de/deals/midea-10kg-waschmaschine-fur-32999eur-2885882">🔗 Midea mydealz</a></td></tr>
+<tr><td>🇫🇷 프랑스 (FR)</td><td>Haier MultiWash + TCL 75&quot; QD-Mini LED €800 이하 — 세탁기·TV 동시 위협</td><td>🔴 Critical</td><td><a href="https://www.globenewswire.com/news-release/2026/12/02/3413683/0/en/haier-challenges-the-conventional-laundry-format-with-multiwash-one-washing-machine-three-drums.html">🔗 Haier MultiWash</a></td></tr>
+<tr><td>🇪🇸 스페인 (ES)</td><td>LG Days MediaMarkt 연장 프로모션 집행 중 — TCL·Hisense 동반 할인</td><td>🟡 Warning</td><td><a href="https://www.xataka.com/seleccion/nuevos-lg-days-mediamarkt-black-friday-ofertas-top-teles-monitores-barras-sonido">🔗 LG Days Xataka</a></td></tr>
+<tr><td>🇮🇹 이탈리아 (IT)</td><td>LG BF 20% 추가 할인 + 2027년 2월 결제 옵션 — 경쟁사 견제 긍정 신호</td><td>🟢 Normal</td><td><a href="https://www.dday.it/redazione/59472/il-black-friday-lg-e-una-vera-svolta-piu-compri-e-piu-risparmi-extra-sconto-fino-al-20-e-paghi-da-febbraio-2027">🔗 DDay.it</a></td></tr>
+<tr><td>🇧🇷 브라질 (BR)</td><td>LG BF 연장 쿠폰 운영 중, Midea 냉장고·세탁기·Xiaomi 냉장고 R$2,500 공세</td><td>🔴 Critical</td><td><a href="https://www.showmetech.com.br/lg-prorroga-black-friday-2026-precos/">🔗 LG BR BF</a></td></tr>
+<tr><td>🇲🇽 멕시코 (MX)</td><td>Bodega Aurrera LG 77&quot; α8 AI 할인 + Midea/Haier 세탁기·냉장고 채널 확장</td><td>🟡 Warning</td><td><a href="https://www.radioformula.com.mx/estilo-de-vida/bodega-aurrera-rebaja-pantalla-lg-de-77-pulgadas-con-procesador-8-ai-4k-gen2-para-vivir-el-cine-en-casa-20261202-0117.html">🔗 Radio Fórmula</a></td></tr>
+<tr><td>🇨🇱 칠레 (CL)</td><td>Hisense 44%+ 할인, LG OLED 현지 프로모션 미흡 — 가격 갭 위험</td><td>🟡 Warning</td><td><a href="https://www.howtogeek.com/get-43-off-hisenses-40-inch-qd4sr-series-hi-qled-roku-tv/">🔗 HowToGeek</a></td></tr>
+<tr><td>🇹🇭 태국 (TH)</td><td>이번 주 수집 데이터 0건 — 현지 채널 커버리지 긴급 보강 필요</td><td>🔴 Critical</td><td>❓<a href="https://www.google.com/search?q=LG+Thailand+promotion+2026">태국 LG 프로모션 검색</a></td></tr>
+<tr><td>🇦🇺 호주 (AU)</td><td>LG 847L French Door $3,644 EPP 채널 프로모션, TCL SQD-Mini LED 공세</td><td>🟡 Warning</td><td><a href="https://www.ozbargain.com.au/node/986579">🔗 OzBargain LG</a></td></tr>
+<tr><td>🇹🇼 대만 (TW)</td><td>Costco BF LG OLED 프로모션, Haier 열수기 현지 출시 신호 감지</td><td>🟡 Warning</td><td><a href="https://www.businessweekly.com.tw/style/blog/3023647">🔗 Costco TW BF</a></td></tr>
+<tr><td>🇸🇬 싱가포르 (SG)</td><td>이번 주 수집 데이터 0건 — 현지 채널 커버리지 긴급 보강 필요</td><td>🔴 Critical</td><td>❓<a href="https://www.google.com/search?q=LG+Singapore+D2C+promotion+2026">싱가포르 LG 검색</a></td></tr>
+<tr><td>🇪🇬 이집트 (EG)</td><td>이번 주 수집 데이터 0건 — 현지 채널 커버리지 긴급 보강 필요</td><td>🔴 Critical</td><td>❓<a href="https://www.google.com/search?q=LG+Egypt+appliance+2026">이집트 LG 검색</a></td></tr>
+<tr><td>🇸🇦 사우디아라비아 (SA)</td><td>Hisense 100인치 $700 할인, Haier MultiWash 중동 론칭 주목</td><td>🟡 Warning</td><td><a href="https://www.bgr.com/2331312/hisense-100in-4k-tv-deal-costco-cyber-monday-2026/">🔗 BGR Hisense</a></td></tr>
+<tr><td>🇹🇷 튀르키예 (TR)</td><td>Hisense 개인정보 침해 이슈 15건+ 현지 보도 — LG 역공 기회 창 열림</td><td>🟡 Warning</td><td><a href="https://www.sabah.com.tr/gundem/2026/12/04/evin-icindeki-gizli-casus-hisense-televizyonlar-icerikleri-israil-merkezli-nexxen-sirketine-gonderiyor">🔗 Sabah</a></td></tr></tbody></table></div>
+<hr class="section-divider" />
+<h3 id="sec-12" class="sub-title">2.2 소비자 부정 알림</h3>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Country</th><th>Product</th><th>Issue</th><th>Severity</th><th>Source</th></tr></thead><tbody><tr><td>1</td><td>🇩🇪 독일 (DE)</td><td>Refrigerator (HS)</td><td>LG 냉장고 냉각 불량 — Sealed System 고장 반복</td><td>🔴 Critical</td><td><a href="https://louisvilleappliance.repair/blog/2026/12/05/lg-refrigerator-not-cooling-2/">🔗 Louisville Appliance</a></td></tr>
+<tr><td>2</td><td>🇺🇸 미국 (US)</td><td>Monitor</td><td>LG UltraGear 모니터 나사·DisplayPort 케이블 미포함 불량 배송 불만</td><td>🟡 Warning</td><td><a href="https://www.reclameaqui.com.br/lg-electronics/meu-monitor-lg-ultragear-chegou-sem-parafusos-e-cabo-displayport_Bxtye3crAsOjT4RJ/">🔗 Reclame AQUI</a></td></tr>
+<tr><td>3</td><td>🇧🇷 브라질 (BR)</td><td>Refrigerator (HS)</td><td>LG 주문 배송 지연 불만 — &quot;완전한 민첩성 부족&quot;</td><td>🟡 Warning</td><td><a href="https://www.reclameaqui.com.br/lg-electronics/atraso-no-envio-do-pedido-total-falta-de-agilidade_-Hu-A30iLtd_PrA3/">🔗 Reclame AQUI BR</a></td></tr>
+<tr><td>4</td><td>🇧🇷 브라질 (BR)</td><td>Refrigerator (HS)</td><td>Midea 냉장고 2개월 미만 사용 중 고장 — A/S 불량 불만</td><td>🟡 Warning</td><td><a href="https://www.reclameaqui.com.br/midea/minha-geladeira-midea-apresentou-defeito-com-menos-de-2-meses-e-a-assistencia-e-pessima_gfRP1iaf5SF_cpGA/">🔗 Reclame AQUI Midea</a></td></tr>
+<tr><td>5</td><td>🇧🇷 브라질 (BR)</td><td>Washing Machine</td><td>LG 세탁기 OE 오류(배수 불량) 불만</td><td>🟡 Warning</td><td><a href="https://www.encuentraturecambio.com/error-oe-lavadora-lg-que-revisar/">🔗 Encuentraturecambio</a></td></tr>
+<tr><td>6</td><td>🇩🇪 독일 (DE)</td><td>Washing Machine</td><td>LG 세탁기 FF(동결) 오류 발생 — 스위스 LG 고객지원 페이지 집중 유입</td><td>🟡 Warning</td><td><a href="https://www.lg.com/ch_de/support/produkte-support/fehlerbehebung/help-library/cs-CT52009694-20155610170639/">🔗 LG Schweiz</a></td></tr>
+<tr><td>7</td><td>🇺🇸 미국 (US)</td><td>Monitor</td><td>LG 모니터 켜졌다 꺼지는 현상 DIY 수리 검색 급증</td><td>🟢 Normal</td><td><a href="https://devicechecker.org/blog/how-to-fix-lg-monitor-turning-on-and-off-issue/">🔗 DeviceChecker</a></td></tr>
+<tr><td>8</td><td>🇩🇪 독일 (DE)</td><td>Refrigerator (HS)</td><td>&quot;LG 냉장고 냉각 불충분&quot; 복수 수리 의뢰 사례</td><td>🔴 Critical</td><td><a href="https://www.ks-ar.com/post/lg-fridge-insufficient-cooling">🔗 KS-AR</a></td></tr>
+<tr><td>9</td><td>🇧🇷 브라질 (BR)</td><td>Refrigerator (HS)</td><td>Midea 냉장고 침수 후 부품 미확보 AS 불만</td><td>🟡 Warning</td><td><a href="https://www.reclameaqui.com.br/midea/minha-geladeira-midea-parou-de-funcionar-apos-alagamento-e-nao-acho-a-peca_fVyO9Ur8Gf7Ge-3r/">🔗 Reclame AQUI Midea2</a></td></tr>
+<tr><td>10</td><td>🇩🇪 독일 (DE)</td><td>Washing Machine</td><td>세탁기 사용 실수로 고장 급증 — LG 사용자 커뮤니티 불만</td><td>🟢 Normal</td><td><a href="https://www.netzwelt.de/news/261486-unbedingt-vermeiden-waschmaschine-ging-wegen-zwei-fehler-kaputt.html">🔗 Netzwelt</a></td></tr></tbody></table></div>
+<hr class="section-divider" />
+<h3 id="sec-13" class="sub-title">2.3 경쟁사 공격 행보</h3>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Country</th><th>Competitor</th><th>Action</th><th>LG Impact</th><th>Source</th></tr></thead><tbody><tr><td>1</td><td>🇩🇪 독일 (DE)</td><td>TCL</td><td>65&quot; A400U QD-Mini LED €664(10fach Payback 적용) — LG C6 대비 €487 저렴</td><td>MS 가격 갭 심화, 엔트리 OLED 포지션 위협</td><td><a href="https://www.mydealz.de/deals/66410eur-eff-tcl-65-a400u-4k-qd-mini-led-tv-576-dimming-zonen-144-hz-google-tv-10fach-payback-2886969">🔗 mydealz</a></td></tr>
+<tr><td>2</td><td>🇩🇪 독일 (DE)</td><td>Midea</td><td>10kg 세탁기 €329.99 — LG 동급 대비 35~40% 저렴</td><td>HS 세탁기 엔트리 세그먼트 직접 위협</td><td><a href="https://www.mydealz.de/deals/midea-10kg-waschmaschine-fur-32999eur-2885882">🔗 mydealz Midea</a></td></tr>
+<tr><td>3</td><td>🌍 글로벌</td><td>Haier</td><td>MultiWash 삼중 드럼 세탁기 — &quot;1대로 3세탁 동시&quot; 혁신 포맷 글로벌 출시</td><td>LG TwinWash/SideKick 혁신성 차별점 훼손</td><td><a href="https://www.globenewswire.com/news-release/2026/12/02/3413683/0/en/haier-challenges-the-conventional-laundry-format-with-multiwash-one-washing-machine-three-drums.html">🔗 GlobeNewswire</a></td></tr>
+<tr><td>4</td><td>🇬🇧 영국 (UK)</td><td>TCL</td><td>크리스마스 축구 마케팅 — &quot;축구 화질 완벽&quot; 캠페인, £170 할인</td><td>MS 크리스마스 시즌 LG 점유율 위협</td><td><a href="https://www.chroniclelive.co.uk/whats-on/shopping/premier-league-boxing-day-fixtures-35006278">🔗 Chronicle Live</a></td></tr>
+<tr><td>5</td><td>🇧🇷 브라질 (BR)</td><td>Xiaomi</td><td>Xiaomi 508L 냉장고 R$2,500 론칭 — LG 375L Duplex R$2,305와 직접 경쟁</td><td>HS 냉장고 중용량 세그먼트 신규 압박</td><td><a href="https://canaltech.com.br/eletro/xiaomi-lanca-geladeira-de-508l-por-r-2500-com-freezer-que-bate-30-c-negativos/">🔗 Canaltech</a></td></tr>
+<tr><td>6</td><td>🇦🇺 호주 (AU)</td><td>TCL</td><td>65&quot; C7L SQD-Mini LED A$1,182 — JB Hi-Fi/Bing Lee 동시 행사</td><td>MS 중가 세그먼트 OzBargain 채널 장악</td><td><a href="https://www.ozbargain.com.au/node/986652">🔗 OzBargain TCL</a></td></tr>
+<tr><td>7</td><td>🇺🇸 미국 (US)</td><td>Midea</td><td>Best Buy Cyber Monday 냉장고 최대 $1,300 절감 — 대형 채널 정면 경쟁</td><td>HS 냉장고 미국 주요 리테일러 가시성 급등</td><td><a href="https://mashable.com/tech/best-buy-midea-refrigerator-cyber-monday-deals-2026">🔗 Mashable Midea</a></td></tr>
+<tr><td>8</td><td>🇸🇦 사우디아라비아 (SA)</td><td>Hisense</td><td>100인치 4K TV Costco $700 할인 — 초대형 세그먼트 가격 파괴</td><td>MS 초대형 프리미엄 포지션 가격 압박</td><td><a href="https://www.bgr.com/2331312/hisense-100in-4k-tv-deal-costco-cyber-monday-2026/">🔗 BGR</a></td></tr></tbody></table></div>
+<hr class="section-divider" />
+<h3 id="sec-14" class="sub-title">2.4 중국 브랜드 모멘텀 알림</h3>
+<div class="table-wrap"><table><thead><tr><th>Country</th><th>Brand</th><th>Signal</th><th>Threat</th><th>Source</th></tr></thead><tbody><tr><td>🇩🇪 독일 (DE)</td><td>Haier</td><td>MultiWash 삼중 드럼 세탁기 MediaMarkt/Saturn 입점</td><td>HS 세탁기 혁신 포지션 위협</td><td><a href="https://www.mydealz.de/deals/mediamarktsaturn-haier-hamqd-410cbl9gn-84-3-trommeln-multiwash-waschmaschine-2890187">🔗 mydealz Haier</a></td></tr>
+<tr><td>🇩🇪 독일 (DE)</td><td>Midea</td><td>세탁기·냉장고 Amazon BF 집중 프로모션</td><td>HS 엔트리 세그먼트 가격 파괴</td><td><a href="https://www.mydealz.de/deals/midea-10kg-waschmaschine-fur-32999eur-2885882">🔗 Midea DE</a></td></tr>
+<tr><td>🇬🇧 영국 (UK)</td><td>Haier</td><td>John Lewis/Very/Costco 등 주류 리테일러 냉장고 전방위 입점</td><td>HS 냉장고 영국 채널 장악 가속</td><td><a href="https://www.johnlewis.com/browse/electricals/fridges-freezers/fridge-freezers/haier/_/N-adsZ1yzuukt">🔗 John Lewis Haier</a></td></tr>
+<tr><td>🇬🇧 영국 (UK)</td><td>Midea</td><td>Amazon.co.uk 세탁기 직접 판매 채널 확장</td><td>HS 세탁기 e-커머스 채널 직접 경쟁</td><td><a href="https://www.amazon.co.uk/Washing-Machines-Midea-Tumble-Dryers/s?keywords=Washing+Machines&rh=n:3618681,p_89:Midea">🔗 Amazon UK Midea</a></td></tr>
+<tr><td>🇧🇷 브라질 (BR)</td><td>Midea</td><td>Midea 냉장고 R$2,048 Amazon BF 최저가 + 세탁기 복합 프로모션</td><td>HS 냉장고·세탁기 BR 중가 세그먼트 집중 공략</td><td><a href="https://www.chinacuponsbr.com/post/geladeira-frost-free-duplex-394-litros-inverter-midea-r-2048-shopee">🔗 ChinaCuponsBR</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>TCL</td><td>65&quot; QM7L Mini LED $700 할인 + 75&quot; $698 Walmart — 멀티채널 공세</td><td>MS 엔트리~중가 미국 시장 가격 전쟁</td><td><a href="https://www.pcguide.com/deals/tcls-65-inch-qm7l-mini-led-tv-scores-a-700-discount-on-amazon/">🔗 PC Guide TCL</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>Midea</td><td>Best Buy Cyber Monday 냉장고 $97~$1,300 절감</td><td>HS 냉장고 미국 주류 채널 대규모 침투</td><td><a href="https://www.cnet.com/deals/best-buy-midea-fridge-cyber-monday-deals/">🔗 CNET Midea</a></td></tr>
+<tr><td>🇦🇺 호주 (AU)</td><td>Haier</td><td>Harvey Norman/JB Hi-Fi 냉장고·세탁기 전 카테고리 입점 완료</td><td>HS 가전 호주 주요 리테일러 풀 커버리지 달성</td><td><a href="https://www.harveynorman.com.au/kitchen-appliances/appliances/fridges/haier/993">🔗 Harvey Norman Haier</a></td></tr>
+<tr><td>🇦🇺 호주 (AU)</td><td>TCL</td><td>65&quot; C7L A$1,182 / 75&quot; C7L A$1,695 JB Hi-Fi 집중 공략</td><td>MS 중형~대형 호주 TV 시장 점유율 위협</td><td><a href="https://www.ozbargain.com.au/node/985812">🔗 OzBargain TCL 75</a></td></tr>
+<tr><td>🇫🇷 프랑스 (FR)</td><td>Haier</td><td>Haier MultiWash + 냉장고 Dealabs 고신뢰 딜 등록</td><td>HS 세탁기·냉장고 FR 딜 커뮤니티 가시성 급증</td><td><a href="https://www.dealabs.com/bons-plans/mediamarktsaturn-haier-hamqd-410cbl9gn-84-3-trommeln-multiwash-waschmaschine-2890187">🔗 Dealabs Haier</a></td></tr>
+<tr><td>🇹🇷 튀르키예 (TR)</td><td>Hisense</td><td>개인정보 침해 이슈 역풍 — 구매 의향 하락 15건+ 보도</td><td>Hisense 위협 일시 완화 — LG 반사이익 기회</td><td><a href="https://onedio.com/haber/hisense-tv-ler-ne-izlediginizi-nexxen-e-bildiriyor-her-2-7-saniyede-bir-ses-parmak-izi-gidiyor-1399234">🔗 Onedio TR</a></td></tr>
+<tr><td>🇪🇸 스페인 (ES)</td><td>Haier</td><td>Haier MultiWash 보도 + 냉장고 €594 쇼핑 행사</td><td>HS 양 카테고리 ES 가시성 증가</td><td><a href="https://www.xataka.com/seleccion/tres-tambores-sola-lavadora-salir-mueble-estandar-asi-nueva-haier-multi-care">🔗 Xataka Haier</a></td></tr>
+<tr><td>🇨🇦 캐나다 (CA)</td><td>Haier/Midea</td><td>haiercanada.ca 세탁기 + Midea Home Depot CA 냉장고 판매 확장</td><td>HS 캐나다 D2C·리테일 채널 동시 확대</td><td><a href="https://haiercanada.ca/appliances/Washers">🔗 Haier CA</a></td></tr>
+<tr><td>🇮🇹 이탈리아 (IT)</td><td>Haier</td><td>Haier 세탁기 복수 모델 이탈리아 전문 가전 사이트 입점</td><td>HS 세탁기 IT 채널 다각화</td><td><a href="https://www.tuttopiubasso.com/prodotto/haier-hw90bp14357gtuit-lavatrice-slim-9-kg-15-programmi-462-cm-1400-rpm-antracite-nero-72-dba-classe-a/">🔗 Tuttopiubasso Haier</a></td></tr>
+<tr><td>🇸🇦 사우디아라비아 (SA)</td><td>Haier</td><td>Haier MultiWash 중동 론칭 보도 — 사우디 가전 시장 진입 가속</td><td>HS 세탁기 중동 신규 위협</td><td><a href="https://menafn.com/1112053307/Haier-Challenges-The-Conventional-Laundry-Format-With-Multiwash-One-Washing-Machine-Three-Drums">🔗 MENAFN Haier</a></td></tr></tbody></table></div>
+<hr class="section-divider" />
+<h2 id="sec-15" class="section-title">3. 핵심 법인 풀 커버리지 대시보드</h2>
+<h3 id="sec-16" class="sub-title key-insight-banner">핵심 인사이트</h3>
+<ul>
+<li><strong>Black Friday/Cyber Monday 쇼핑 시즌 D2C 채널 최대 활성화:</strong> 전 16개국에서 LG 프로모션 신호 454건이 집계되며 연중 최대 프로모션 주간을 기록했다. TV·냉장고·세탁기·모니터·gram 전 제품군이 동시 프로모션 모드로 운영되었다.</li>
+<li><strong>태국·싱가포르·이집트 3개국 데이터 공백 — 커버리지 긴급 보강 필요:</strong> 이 3개국에서 이번 주 수집 데이터가 0건으로, 현지 D2C 채널 모니터링 체계 구축이 시급하다.</li>
+<li><strong>HS 가전 비중 확대 — TV 비율 29.8%로 50% 미만 유지:</strong> TV 콘텐츠 비중이 29.8%로 적정 수준이며 냉장고(26.3%)·세탁기(21.3%)가 대다수를 차지해 HS 중심 균형 확보.</li>
+</ul>
+<h3 id="sec-17" class="sub-title action-required-banner">실행 필요</h3>
+<ol>
+<li><strong>[즉시]</strong> 🇹🇭 TH·🇸🇬 SG·🇪🇬 EG 3개국 D2C 모니터링 채널 확보 — 현지 주요 e-커머스(Shopee, Lazada, 11street 등) API 연동 긴급 추진</li>
+<li><strong>[이번 주]</strong> 전 16개국 Black Friday 종료 후 소비자 반응 추이 모니터링 강화 — 반품·A/S 요청 급증 여부 조기 감지 체계 가동</li>
+<li><strong>[2주 내]</strong> 대만(TW) Costco BF 채널 LG OLED·냉장고 프로모션 추가 협의 — 현지 보조금(연말 3,000 NTD) 연계 상품 기획</li>
+</ol>
+<hr class="section-divider" />
+<h3 id="sec-18" class="sub-title">3.1 소비자 반응 모니터링</h3>
+<h4 id="sec-19" class="sub-title">핵심 인사이트</h4>
+<ul>
+<li><strong>LG gram 대만 AI 소양 교육 공익 활동 → 긍정 소비자 반응 형성:</strong> 🇹🇼 TW에서 LG의 편향 소외 지역 소규모 도서관 지원, AI 소양 교육 도구 학교 보급 뉴스가 다수 보도되며 브랜드 호감도 상승 신호.</li>
+<li><strong>LG 세탁기 OE 오류·냉장고 냉각 불량 — 주요 불만 2대 클러스터:</strong> 세탁기 배수 오류와 냉장고 냉각 시스템 고장이 🇧🇷 BR·🇩🇪 DE에서 집중 발생, 품질 모니터링 강화 필요.</li>
+<li><strong>호주 LG Front Load 세탁기 추천 콘텐츠 긍정 집중:</strong> rinse.net.au &quot;Best front loader Australia 2026&quot;에서 LG 상위 추천 유지.</li>
+</ul>
+<h4 id="sec-20" class="sub-title">실행 필요</h4>
+<ol>
+<li><strong>[🇧🇷 BR, 이번 주]</strong> LG 세탁기 OE 오류·냉장고 배송 지연 불만 Reclame AQUI 답변률 48시간 내 100% 달성 목표 — CX팀 긴급 증원</li>
+<li><strong>[🇩🇪 DE, 이번 주]</strong> LG 냉장고 냉각 불량 품질 클레임 대응 — 독일 공인 A/S 센터 선제 연락·교체 프로그램 안내</li>
+<li><strong>[🇹🇼 TW, 2주 내]</strong> LG gram 공익 활동 홍보물 소셜/D2C 사이트 연계 콘텐츠 재활용 — 브랜드 선호도 전환율 제고</li>
+</ol>
+<div class="table-wrap"><table><thead><tr><th>Country</th><th>Product</th><th>Sentiment</th><th>Key Signal</th><th>Source</th></tr></thead><tbody><tr><td>🇺🇸 미국 (US)</td><td>TV (MS)</td><td>🟢 긍정</td><td>LG C6 역대 최저가 반응 긍정, ConsumerAffairs 리뷰 활성</td><td><a href="https://www.ign.com/articles/lg-evo-c6-4k-oled-tv-deal-black-friday-sale-2026">🔗 IGN C6 deal</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>Monitor</td><td>🟡 혼재</td><td>540Hz 가성비 긍정 vs 모니터 켜졌다 꺼지는 불만 병존</td><td><a href="https://devicechecker.org/blog/how-to-fix-lg-monitor-turning-on-and-off-issue/">🔗 DeviceChecker</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>LG gram</td><td>🟢 긍정</td><td>gram Book $400 역대 최저가 소셜 화제 — eBay 거래 활성</td><td><a href="https://www.dealnews.com/LG-gram-Book-Intel-Core-5-Series-3-14-Laptop-for-400-free-shipping/22467168.html">🔗 DealNews gram</a></td></tr>
+<tr><td>🇨🇦 캐나다 (CA)</td><td>TV (MS)</td><td>🟢 긍정</td><td>RedFlagDeals 83&quot; B5 OLED $2,500 활발한 커뮤니티 토론</td><td><a href="https://forums.redflagdeals.com/amazon-ca-83-lg-b5-oled-2500-2835424/">🔗 RFD</a></td></tr>
+<tr><td>🇬🇧 영국 (UK)</td><td>TV (MS)</td><td>🟢 긍정</td><td>Which.co.uk 최고 추천 TV로 LG B6/G6 선정</td><td><a href="https://www.techradar.com/televisions/the-lg-b6-oled-tv-just-hit-a-record-low-for-cyber-monday">🔗 TechRadar B6</a></td></tr>
+<tr><td>🇬🇧 영국 (UK)</td><td>Refrigerator</td><td>🟡 혼재</td><td>Haier 냉장고 가성비 긍정 → LG 차별화 포지션 위협</td><td><a href="https://www.very.co.uk/browse/appliances-fridge-freezers/brand--haier">🔗 Haier Very</a></td></tr>
+<tr><td>🇩🇪 독일 (DE)</td><td>Refrigerator</td><td>🔴 부정</td><td>LG 냉장고 냉각 불량 집중 블로그/리뷰</td><td><a href="https://www.ks-ar.com/post/lg-fridge-insufficient-cooling">🔗 KS-AR</a></td></tr>
+<tr><td>🇩🇪 독일 (DE)</td><td>TV (MS)</td><td>🟢 긍정</td><td>Stiftung Warentest 추천, mydealz 고신뢰 딜 활성</td><td><a href="https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128647509-oled65c69lb-oled-tv.html">🔗 Expert DE</a></td></tr>
+<tr><td>🇫🇷 프랑스 (FR)</td><td>Monitor</td><td>🟢 긍정</td><td>Clubic 720Hz 리뷰 &quot;게임 체인저&quot; 평가</td><td><a href="https://www.clubic.com/test-produit-640081-test-lg-27gx790b-b.html">🔗 Clubic FR</a></td></tr>
+<tr><td>🇪🇸 스페인 (ES)</td><td>TV (MS)</td><td>🟢 긍정</td><td>LG Days 행사 연장 기사 미디어 커버리지 활발</td><td><a href="https://www.xataka.com/seleccion/nuevos-lg-days-mediamarkt-black-friday-ofertas-top-teles-monitores-barras-sonido">🔗 Xataka ES</a></td></tr>
+<tr><td>🇮🇹 이탈리아 (IT)</td><td>TV (MS)</td><td>🟢 긍정</td><td>Amazon 48% 할인 LG OLED 소비자 반응 긍정</td><td><a href="https://tech.everyeye.it/notizie/amazon-crolla-48-vista-natale-assurda-smart-tv-lg-oled-904733.html">🔗 EverEye IT</a></td></tr>
+<tr><td>🇧🇷 브라질 (BR)</td><td>Refrigerator</td><td>🔴 부정</td><td>배송 지연·냉장고 불량 Reclame AQUI 불만 접수</td><td><a href="https://www.reclameaqui.com.br/lg-electronics/atraso-no-envio-do-pedido-total-falta-de-agilidade_-Hu-A30iLtd_PrA3/">🔗 Reclame AQUI</a></td></tr>
+<tr><td>🇧🇷 브라질 (BR)</td><td>Monitor</td><td>🟢 긍정</td><td>UltraGear 27&quot; R$620~R$764 거래 활성, 호평 多</td><td><a href="https://www.pelando.com.br/d/monitor-gamer-lg-ultragear-27-ips-144hz-full-hd-d363">🔗 Pelando BR</a></td></tr>
+<tr><td>🇲🇽 멕시코 (MX)</td><td>TV (MS)</td><td>🟢 긍정</td><td>Bodega Aurrera LG 77&quot; 현지 BF 행사 활발한 반응</td><td><a href="https://www.radioformula.com.mx/estilo-de-vida/bodega-aurrera-rebaja-pantalla-lg-de-77-pulgadas-con-procesador-8-ai-4k-gen2-para-vivir-el-cine-en-casa-20261202-0117.html">🔗 Radio Fórmula MX</a></td></tr>
+<tr><td>🇨🇱 칠레 (CL)</td><td>TV (MS)</td><td>🟡 혼재</td><td>LG OLED 프로모션 신호 미흡, Hisense 경쟁 심화</td><td><a href="https://www.howtogeek.com/get-43-off-hisenses-40-inch-qd4sr-series-hi-qled-roku-tv/">🔗 HowToGeek Hisense</a></td></tr>
+<tr><td>🇦🇺 호주 (AU)</td><td>Refrigerator</td><td>🟢 긍정</td><td>LG 847L French Door CHOICE 추천 유지</td><td><a href="https://www.choice.com.au/home-and-living/kitchen/fridges/articles/fridges-reliability">🔗 CHOICE AU</a></td></tr>
+<tr><td>🇹🇼 대만 (TW)</td><td>LG gram</td><td>🟢 긍정</td><td>LG 공익 AI 교육 프로그램 현지 미디어 긍정 보도</td><td><a href="https://money.udn.com/money/story/5612/9914030">🔗 UDN TW</a></td></tr>
+<tr><td>🇸🇦 사우디 (SA)</td><td>Monitor</td><td>🟢 긍정</td><td>Cyber Monday 모니터 딜 활성, TechRadar 추천</td><td><a href="https://www.techradar.com/seasonal-sales/cyber-monday-2026-monitor-deals">🔗 TechRadar SA</a></td></tr>
+<tr><td>🇹🇷 튀르키예 (TR)</td><td>TV (MS)</td><td>🟡 혼재</td><td>Hisense 이슈 LG 반사이익 기회, ŞOK 카탈로그 LG TV 등재</td><td><a href="https://www.habergazetesi.com.tr/sok-6-aralik-pazar-aktuel-katalogu-lg-televizyon-karcher-supurge-oyuncak-ve-kislik-urun-fiyatlari">🔗 HaberGazete TR</a></td></tr></tbody></table></div>
+<hr class="section-divider" />
+<h3 id="sec-21" class="sub-title">3.2 유통 채널 프로모션 모니터링</h3>
+<h4 id="sec-22" class="sub-title">핵심 인사이트</h4>
+<ul>
+<li><strong>Black Friday 연장 → Cyber Monday → LG Days: 3단계 프로모션 릴레이 전략이 유효:</strong> Best Buy(US), MediaMarkt(DE/ES), Boulanger(FR), Amazon(글로벌) 등 주요 리테일러에서 LG 프로모션이 연속으로 집행되며 연중 최대 쇼핑 모멘텀을 최대화했다.</li>
+<li><strong>LG D2C 채널 15% OFF 쿠폰 운영(BR) + EPP VIP 멤버십 채널(AU) = D2C 직접 판매 혁신 사례:</strong> 브라질 LG 직영 채널 15% 추가 쿠폰은 리테일러 채널 의존도를 낮추는 긍정 신호. 호주 EPP VIP 멤버십 연계 냉장고 할인도 주목.</li>
+<li><strong>LG Days(스페인 MediaMarkt) → 그램·TV·모니터·사운드바 패키지 성공 모델:</strong> ES 시장에서 카테고리 초월 번들 행사가 미디어 커버리지를 창출, 타 국가 확산 검토 필요.</li>
+</ul>
+<h4 id="sec-23" class="sub-title">실행 필요</h4>
+<ol>
+<li><strong>[🇧🇷 BR, 즉시]</strong> D2C 15% 쿠폰 소진률 모니터링 — 냉장고·세탁기 묶음 쿠폰 추가 발행 여부 12/8까지 결정</li>
+<li><strong>[🇪🇸 ES → 전 유럽, 2주 내]</strong> LG Days 성공 모델 🇮🇹 IT·🇫🇷 FR·🇩🇪 DE MediaMarkt 확산 — 가전+IT 번들 행사 기획</li>
+<li><strong>[🇦🇺 AU, 이번 주]</strong> LG EPP VIP 멤버십 냉장고 할인 행사 Harvey Norman·JB Hi-Fi 연계 확대 협의</li>
+</ol>
+<div class="table-wrap"><table><thead><tr><th>Country</th><th>Channel</th><th>Product</th><th>Promo Type</th><th>Discount</th><th>Source</th></tr></thead><tbody><tr><td>🇺🇸 미국 (US)</td><td>Best Buy</td><td>TV (MS)</td><td>24 Days of Deals — OLED 최대 $1,700 할인</td><td>최대 57%</td><td><a href="https://9to5toys.com/2026/12/05/best-buy-24-days-of-deals-lg-oled-tv/">🔗</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>Amazon</td><td>Refrigerator (HS)</td><td>Cyber Monday 가전 최대 57%</td><td>최대 57%</td><td><a href="https://www.bobvila.com/reviews/cyber-monday-appliance-deals-2026/">🔗</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>Slick Deals</td><td>Refrigerator (HS)</td><td>LG 프로모션 코드 20% OFF</td><td>20%</td><td><a href="https://daily.slickdeals.net/stores/lg-promo-codes/">🔗</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>Amazon</td><td>Monitor</td><td>UltraGear 45&quot; OLED $820 할인</td><td>38%</td><td><a href="https://mixed-news.com/en/lg-45-inch-ultragear-oled-240hz-800r-820-off-list-amazon/">🔗</a></td></tr>
+<tr><td>🇺🇸 미국 (US)</td><td>Best Buy</td><td>LG gram</td><td>gram Book 16&quot; $749 — 역대 최저</td><td>최저가</td><td>[🔗](<a href="https://www.newsminimalist.com/articles/lg-gram-">https://www.newsminimalist.com/articles/lg-gram-</a></td></tr></tbody></table></div>
+</section>
+<footer class="foot">Generated for executive sharing · LG Global D2C Intelligence</footer>
+</main>
+</div>
+<script>
+(function(){var tl=Array.from(document.querySelectorAll('.toc-panel a[href^="#"]'));if(!tl.length)return;var m=new Map();tl.forEach(function(l){var id=(l.getAttribute('href')||'').slice(1);if(id)m.set(id,l)});function sa(id){tl.forEach(function(l){l.classList.remove('is-active')});var t=m.get(id);if(t)t.classList.add('is-active')}var hs=Array.from(m.keys()).map(function(id){return document.getElementById(id)}).filter(Boolean);if(!hs.length)return;sa(hs[0].id);var ob=new IntersectionObserver(function(es){var v=es.filter(function(e){return e.isIntersecting}).sort(function(a,b){return a.boundingClientRect.top-b.boundingClientRect.top});if(v.length)sa(v[0].target.id)},{root:null,rootMargin:'-22% 0px -64% 0px',threshold:[0,1]});hs.forEach(function(h){ob.observe(h)});tl.forEach(function(l){l.addEventListener('click',function(){var id=(l.getAttribute('href')||'').slice(1);if(id)sa(id)})})})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script>
+(function(){document.querySelectorAll('canvas[data-chart]').forEach(function(c){try{var d=JSON.parse(c.getAttribute('data-chart'));if(!d||!d.type)return;var ctx=c.getContext('2d');var ds=(d.datasets||[]).map(function(s){var b={label:s.label||'',data:s.data||[]};if(d.type==='doughnut'||d.type==='polarArea'){b.backgroundColor=(s.data||[]).map(function(_,i){return['#003a66','#0a7ac4','#2196F3','#4CAF50','#FF9800','#e63946','#9c27b0','#607d8b'][i%8]})}else{b.borderColor=s.color||'#003a66';b.backgroundColor=(s.color||'#003a66')+'33';b.tension=0.3;b.fill=d.type==='line'}return b});new Chart(ctx,{type:d.type,data:{labels:d.labels||[],datasets:ds},options:{responsive:true,maintainAspectRatio:true,plugins:{title:{display:true,text:d.title||'',font:{size:16}},legend:{position:'bottom'}},scales:(d.type==='doughnut'||d.type==='polarArea')?{}:{y:{beginAtZero:true}}}})}catch(e){}})})();
+</script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+{
+  "region": "asia",
+  "region_name_ko": "아시아 태평양",
+  "region_name_en": "Asia Pacific",
+  "countries": [
+    "AU",
+    "TW",
+    "SG",
+    "TH"
+  ],
+  "total_records": 147,
+  "country_breakdown": {
+    "AU": 66,
+    "TW": 81
+  },
+  "product_breakdown": {
+    "TV": 42,
+    "Refrigerator": 36,
+    "Washing Machine": 35,
+    "Monitor": 17,
+    "LG gram": 17
+  },
+  "brand_breakdown": {
+    "LG": 100,
+    "Samsung": 3,
+    "TCL": 10,
+    "Hisense": 13,
+    "Haier": 14,
+    "Midea": 7
+  },
+  "pillar_breakdown": {
+    "Retail Channel Promotions": 42,
+    "Chinese Brand Threat Tracking": 40,
+    "Competitive Price & Positioning": 24,
+    "Consumer Sentiment": 41
+  },
+  "chinese_brand_total": 44,
+  "lg_total": 100,
+  "country_data": {
+    "AU": {
+      "total": 66,
+      "products": {
+        "TV": 24,
+        "Refrigerator": 17,
+        "Washing Machine": 15,
+        "Monitor": 5,
+        "LG gram": 5
+      },
+      "brands": {
+        "LG": 32,
+        "Samsung": 3,
+        "TCL": 10,
+        "Haier": 11,
+        "Hisense": 3,
+        "Midea": 7
+      },
+      "chinese_count": 31,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "[NSW, ACT, VIC, QLD] LG 77\" OLED Evo AI C6 4K Smart TV 2026 & LG H7 Soundbar $4,390.32 + Delivery ($0 C&C) @ Bing Lee - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986665",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "30 best Cyber Monday TV deals you can still get — save up to 54% on LG, Samsung, Sony, TCL and more | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/sales-events/best-cyber-monday-tv-deals-nov-30-2026",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 65\" P8LS 4K QD Mini LED Google TV (65P8LS) $795 (Was $1,017) + Delivery ($0 C&C/In-Store) @ JB Hi-Fi - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/985832",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 75\" C7L SQD-Mini LED 4K UHD Google TV with Gemini (2026) $1695 + Delivery (C&C/In-Store) @ JB Hi-Fi - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/985812",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 65\" 65C7L 4K SQD-Mini LED Google TV $1182.72 Delivered / C&C @ Bing Lee - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986652",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "Refrigerator",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG 847L French Door Fridge GF-V900MBLC $3,644.19 Delivered @ LG (EPP VIP Membership Required) - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986579",
+          "confidence": "high"
+        },
+        {
+          "brand": "TCL",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "TCL 65C7L 65 Inch TV $1,337 / $1,203.30 (with eBay Plus) + $0 Delivery to Select Postcodes @ Appliances Online eBay - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986878",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense 65\" ULED U7SAU Mini-LED Smart TV $1,138 @ Binglee - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986670",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense 50\" Q6SAU 4K Hi-QLED Smart TV $508 (price beat ($568) + $60 off $400 spend) + Delivery ($0 C&C/in-store) @ The Good Guys - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986503",
+          "confidence": "high"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Chinese Brand Threat Tracking",
+          "value": "Hisense 2.5kw Reverse Cycle Split System $569, Hisense 58\" 4K Hi-Qled TV $552 (Using Price Check+Code) @TheGoodGuys - OzBargain",
+          "source": "ozbargain.com.au",
+          "source_url": "https://www.ozbargain.com.au/node/986489",
+          "confidence": "high"
+        }
+      ]
+    },
+    "TW": {
+      "total": 81,
+      "products": {
+        "TV": 18,
+        "Refrigerator": 19,
+        "Washing Machine": 20,
+        "Monitor": 12,
+        "LG gram": 12
+      },
+      "brands": {
+        "LG": 68,
+        "Hisense": 10,
+        "Haier": 3
+      },
+      "chinese_count": 13,
+      "top_signals": [
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG promo codes for December 2026 | 25% OFF",
+          "source": "techradar.com",
+          "source_url": "https://www.techradar.com/coupons/lg",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Promo Codes in Dec 2026 | 25% OFF | Tom's Guide",
+          "source": "tomsguide.com",
+          "source_url": "https://www.tomsguide.com/tvs/lg-coupon-codes",
+          "confidence": "high"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "Lg 75吋 顯示器的比價推薦- 2026年12月|飛比價格",
+          "source": "feebee.com.tw",
+          "source_url": "https://feebee.com.tw/all/lg%2075%E5%90%8B%20%E9%A1%AF%E7%A4%BA%E5%99%A8/",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Promo Codes in Dec 2026 | 25% OFF | Tom's Hardware",
+          "source": "tomshardware.com",
+          "source_url": "https://www.tomshardware.com/coupons/lg.com",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "【2026獨家優惠】LiTV 優惠比官方更便宜！教你選擇最適合你的訂閱方案",
+          "source": "onion-net.com.tw",
+          "source_url": "https://www.onion-net.com.tw/news_detail/litv-offers",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG UltraFine evo 6K Monitor drops to $1,299 with $700 coupon",
+          "source": "appleinsider.com",
+          "source_url": "https://appleinsider.com/articles/26/12/04/bh-slashes-lg-ultrafine-6k-monitor-to-129999-with-coupon",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG Discount Codes - 10% Off - December 2026 - Wowcher",
+          "source": "wowcher.co.uk",
+          "source_url": "https://www.wowcher.co.uk/discountcodes/lg.com",
+          "confidence": "medium"
+        },
+        {
+          "brand": "LG",
+          "product": "TV",
+          "pillar": "Retail Channel Promotions",
+          "value": "LG B7 OLED 2027 leaks hint at efficient 2-layer panel - Notebookcheck News",
+          "source": "notebookcheck.net",
+          "source_url": "https://www.notebookcheck.net/LG-B7-OLED-2027-leaks-hint-at-efficient-2-layer-panel.1467057.0.html",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "2万元以上新房装修独立式海信E8系列电视怎么选？3个维度说透+FAQ",
+          "source": "weibo.com",
+          "source_url": "https://weibo.com/2/detail/comos:nkazmpe8384616",
+          "confidence": "medium"
+        },
+        {
+          "brand": "Hisense",
+          "product": "TV",
+          "pillar": "Competitive Price & Positioning",
+          "value": "海信E8系列电视卧室用1000以内够吗？3个维度说清真相+FAQ",
+          "source": "weibo.com",
+          "source_url": "https://weibo.com/2/detail/comos:nkauhku6763550",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "SG": {
+      "total": 0,
+      "products": {},
+      "brands": {},
+      "chinese_count": 0,
+      "top_signals": []
+    },
+    "TH": {
+      "total": 0,
+      "products": {},
+      "brands": {},
+      "chinese_count": 0,
+      "top_signals": []
+    }
+  },
+  "date_key": "2026-12-07",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-05"
+}
