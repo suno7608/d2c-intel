@@ -47,6 +47,8 @@ D2C_SUBSCRIBER_SPREADSHEET_ID = os.environ.get(
     "1pRSw05o8UKOzFZxvvX2zvq02N2NFJ25uPyZQy31EzJg",
 )
 D2C_SUBSCRIBER_RANGE = "설문지 응답 시트1!B2:B"
+# Addresses that hard-bounced (550). Managed by scripts/d2c_bounce_sync.py.
+D2C_EXCLUDE_RANGE = "'반송·제외'!A2:A"
 DEFAULT_TOKEN_PATH = os.environ.get(
     "GOOGLE_TOKEN_PATH",
     os.path.expanduser("~/.openclaw/workspace/tools/google-token.json"),
@@ -59,6 +61,38 @@ EMAIL_PATTERN = re.compile(
 BLOCKED_EMAILS: set = {
     "ektjs88@gmail.com",
 }
+
+
+def get_excluded_emails() -> set:
+    """Addresses listed in the '반송·제외' tab; they must never be sent to.
+
+    Same token/scope handling as get_sheet_subscribers (no forced scope list).
+    A missing tab or a read error only logs a warning and excludes nobody.
+    """
+    spreadsheet_id = os.environ.get("D2C_SUBSCRIBER_SPREADSHEET_ID", D2C_SUBSCRIBER_SPREADSHEET_ID)
+    token_path = os.environ.get("GOOGLE_TOKEN_PATH", DEFAULT_TOKEN_PATH)
+    if not os.path.exists(token_path):
+        return set()
+    try:
+        creds = Credentials.from_authorized_user_file(token_path)
+        creds.refresh(Request())
+        service = build("sheets", "v4", credentials=creds)
+        result = (
+            service.spreadsheets()
+            .values()
+            .get(spreadsheetId=spreadsheet_id, range=D2C_EXCLUDE_RANGE)
+            .execute()
+        )
+        excluded = {
+            (row[0] if row else "").strip().lower()
+            for row in result.get("values", [])
+        }
+        excluded.discard("")
+        logger.info(f"Bounce-excluded addresses: {len(excluded)}")
+        return excluded
+    except Exception as e:
+        logger.warning(f"Failed to read bounce-exclusion tab (nobody excluded): {e}")
+        return set()
 
 
 def get_sheet_subscribers() -> list:
@@ -362,15 +396,16 @@ def main():
     recipients_str = os.environ.get("REPORT_RECIPIENTS", "")
     env_emails = [e.strip().lower() for e in recipients_str.split(",") if e.strip()]
     sheet_emails = get_sheet_subscribers()
+    excluded_emails = get_excluded_emails()
 
     seen = set()
     to_emails = []
     for e in env_emails + sheet_emails:
-        if e not in seen and e not in BLOCKED_EMAILS:
+        if e not in seen and e not in BLOCKED_EMAILS and e not in excluded_emails:
             to_emails.append(e)
             seen.add(e)
 
-    logger.info(f"Final recipients: {len(to_emails)} (env={len(env_emails)}, sheet={len(sheet_emails)})")
+    logger.info(f"Final recipients: {len(to_emails)} (env={len(env_emails)}, sheet={len(sheet_emails)}, excluded={len(excluded_emails)})")
 
     cc_str = os.environ.get("D2C_EMAIL_CC", "")
     cc_emails = [e.strip() for e in cc_str.split(",") if e.strip()]
