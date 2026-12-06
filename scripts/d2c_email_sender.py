@@ -71,9 +71,11 @@ def get_sheet_subscribers() -> list:
         return []
 
     try:
-        creds = Credentials.from_authorized_user_file(
-            token_path, ["https://www.googleapis.com/auth/spreadsheets.readonly"]
-        )
+        # Do NOT pass a scope list here: on refresh Google rejects any scope that is
+        # not literally in the originally granted set (invalid_scope), and
+        # "spreadsheets.readonly" != granted "spreadsheets". Use the token's own scopes,
+        # same as the Gmail send path.
+        creds = Credentials.from_authorized_user_file(token_path)
         creds.refresh(Request())
         service = build("sheets", "v4", credentials=creds)
         result = (
