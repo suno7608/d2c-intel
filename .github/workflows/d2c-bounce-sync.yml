@@ -1,0 +1,55 @@
+name: D2C Bounce Sync
+
+# Moves hard-bounced (5xx) report recipients from the subscriber tab to the
+# '반송·제외' tab. The weekly report goes out Sunday evening UTC; bounces arrive
+# within minutes, so a daily run (09:30 KST) picks them up the next morning.
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only log what would be moved'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: d2c-bounce-sync
+  cancel-in-progress: false
+
+jobs:
+  bounce-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install google-auth google-api-python-client
+
+      - name: Sync bounces
+        env:
+          GOOGLE_TOKEN_JSON: ${{ secrets.GOOGLE_TOKEN_JSON }}
+          GOOGLE_TOKEN_PATH: /tmp/google-token.json
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          token_path="$GOOGLE_TOKEN_PATH"
+          trap 'rm -f "$token_path"' EXIT
+          if [ -z "${GOOGLE_TOKEN_JSON}" ]; then
+            echo "ERROR: GOOGLE_TOKEN_JSON is empty" >&2
+            exit 1
+          fi
+          (umask 077; printf '%s' "$GOOGLE_TOKEN_JSON" > "$token_path")
+          unset GOOGLE_TOKEN_JSON
+          args="--days 3"
+          if [ "$DRY_RUN" = "true" ]; then args="$args --dry-run"; fi
+          python scripts/d2c_bounce_sync.py $args

@@ -220,6 +220,9 @@ jobs:
           (umask 077; printf '%s' "$GOOGLE_TOKEN_JSON" > "$token_path")
           chmod 600 "$token_path"
           unset GOOGLE_TOKEN_JSON
+          # Best effort: move last week's hard-bounced addresses to the '반송·제외'
+          # tab before sending, so they are excluded from this run. Never blocks the send.
+          python scripts/d2c_bounce_sync.py --days 8 || echo "WARN: bounce sync failed (continuing)"
           python scripts/d2c_email_sender.py "$DATE_KEY"
 
       # ── Step 8: Summary ──
