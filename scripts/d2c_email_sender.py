@@ -39,7 +39,9 @@ from googleapiclient.discovery import build
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 REPORTS_DIR = ROOT_DIR / "reports"
+SENT_DIR = REPORTS_DIR / "sent"
 LOG_DIR = ROOT_DIR / "logs"
+CONFIG_DIR = ROOT_DIR / "config"
 
 # Google Sheets subscriber config — credentials via env vars
 D2C_SUBSCRIBER_SPREADSHEET_ID = os.environ.get(
@@ -56,12 +58,39 @@ EMAIL_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+# Legacy hardcoded blocklist — now also loaded from config file
 BLOCKED_EMAILS: set = {
     "ektjs88@gmail.com",
 }
 
 
-def get_sheet_subscribers() -> list:
+def load_blocklist() -> set:
+    """Load email blocklist from config file."""
+    blocklist_file = CONFIG_DIR / "email_blocklist.txt"
+    blocked = set(BLOCKED_EMAILS)
+    
+    if not blocklist_file.exists():
+        logger.warning(f"Blocklist file not found: {blocklist_file}")
+        return blocked
+    
+    try:
+        with open(blocklist_file, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                # Skip empty lines and comments
+                if not line or line.startswith("#"):
+                    continue
+                email = line.lower()
+                if EMAIL_PATTERN.match(email):
+                    blocked.add(email)
+        logger.info(f"Loaded {len(blocked)} blocked emails from {blocklist_file}")
+    except Exception as e:
+        logger.warning(f"Failed to load blocklist: {e}")
+    
+    return blocked
+
+
+def get_sheet_subscribers(blocked_emails: set) -> list:
     """Fetch subscriber emails from Google Sheets."""
     spreadsheet_id = os.environ.get("D2C_SUBSCRIBER_SPREADSHEET_ID", D2C_SUBSCRIBER_SPREADSHEET_ID)
     token_path = os.environ.get("GOOGLE_TOKEN_PATH", DEFAULT_TOKEN_PATH)
@@ -88,7 +117,7 @@ def get_sheet_subscribers() -> list:
         emails = []
         for row in rows:
             email = (row[0] if row else "").strip().lower()
-            if email and EMAIL_PATTERN.match(email) and email not in BLOCKED_EMAILS:
+            if email and EMAIL_PATTERN.match(email) and email not in blocked_emails:
                 emails.append(email)
         logger.info(f"Google Sheets subscribers: {len(emails)} valid emails from {len(rows)} rows")
         return emails
@@ -287,13 +316,13 @@ def build_email_html(
 # ──────────────────────────────────────────────────────────────
 
 def send_email(
-    to_emails: list,
-    cc_emails: list,
+    owner_email: str,
+    bcc_emails: list,
     subject: str,
     html_content: str,
     pdf_path: Path = None,
 ) -> bool:
-    """Gmail API로 이메일을 발송합니다."""
+    """Gmail API로 이메일을 발송합니다 (Bcc로 subscriber 주소 노출 방지)."""
     token_path = os.environ.get("GOOGLE_TOKEN_PATH", DEFAULT_TOKEN_PATH)
 
     if not os.path.exists(token_path):
@@ -311,11 +340,12 @@ def send_email(
     from_email = os.environ.get("D2C_SENDER_EMAIL", "suno7608@gmail.com")
 
     # Build MIME message
+    # To: owner only, Bcc: all subscribers (prevents address exposure)
     msg = MIMEMultipart()
     msg["From"] = f"D2C Global Intelligence <{from_email}>"
-    msg["To"] = ", ".join(to_emails)
-    if cc_emails:
-        msg["Cc"] = ", ".join(cc_emails)
+    msg["To"] = owner_email
+    if bcc_emails:
+        msg["Bcc"] = ", ".join(bcc_emails)
     msg["Subject"] = subject
 
     msg.attach(MIMEText(html_content, "html", "utf-8"))
@@ -331,7 +361,7 @@ def send_email(
     try:
         raw = base64.urlsafe_b64encode(msg.as_bytes()).decode()
         result = gmail.users().messages().send(userId="me", body={"raw": raw}).execute()
-        logger.info(f"Email sent via Gmail API: id={result['id']}, to={to_emails}")
+        logger.info(f"Email sent via Gmail API: id={result['id']}, recipients={len(bcc_emails) + 1}")
         return True
     except Exception as e:
         logger.error(f"Gmail API send error: {e}")
@@ -350,30 +380,51 @@ def main():
 
     date_key = args.date_key
     is_monthly = args.monthly
+    force_resend = os.environ.get("FORCE_RESEND", "false").lower() == "true"
 
     LOG_DIR.mkdir(parents=True, exist_ok=True)
     fh = logging.FileHandler(LOG_DIR / f"email_sender_{date_key}.log", encoding="utf-8")
     fh.setFormatter(logging.Formatter("[%(asctime)s] %(levelname)s: %(message)s"))
     logger.addHandler(fh)
 
-    logger.info(f"D2C Email Sender — date={date_key}, monthly={is_monthly}")
+    logger.info(f"D2C Email Sender — date={date_key}, monthly={is_monthly}, force_resend={force_resend}")
 
-    # Recipients: env var + Google Sheets subscribers (deduplicated)
+    # Check send log to prevent duplicate sends
+    SENT_DIR.mkdir(parents=True, exist_ok=True)
+    send_marker = SENT_DIR / f"{date_key}.json"
+    
+    if send_marker.exists() and not force_resend:
+        logger.info(f"Email already sent for {date_key} (marker exists: {send_marker})")
+        print(f"[d2c_email_sender] Email already sent for {date_key}, skipping (use force_resend=true to override)")
+        return 0
+
+    # Load blocklist
+    blocked_emails = load_blocklist()
+    logger.info(f"Blocklist loaded: {len(blocked_emails)} addresses")
+
+    # Recipients: env var + Google Sheets subscribers (deduplicated, normalized, blocklist filtered)
     recipients_str = os.environ.get("REPORT_RECIPIENTS", "")
     env_emails = [e.strip().lower() for e in recipients_str.split(",") if e.strip()]
-    sheet_emails = get_sheet_subscribers()
+    sheet_emails = get_sheet_subscribers(blocked_emails)
 
     seen = set()
-    to_emails = []
+    all_recipients = []
     for e in env_emails + sheet_emails:
-        if e not in seen and e not in BLOCKED_EMAILS:
-            to_emails.append(e)
-            seen.add(e)
+        email_normalized = e.strip().lower()
+        if email_normalized and email_normalized not in seen and email_normalized not in blocked_emails:
+            all_recipients.append(email_normalized)
+            seen.add(email_normalized)
 
-    logger.info(f"Final recipients: {len(to_emails)} (env={len(env_emails)}, sheet={len(sheet_emails)})")
+    if not all_recipients:
+        logger.error("No valid recipients after deduplication and blocklist filtering")
+        print("[d2c_email_sender] ERROR: No valid recipients", file=sys.stderr)
+        return 1
 
-    cc_str = os.environ.get("D2C_EMAIL_CC", "")
-    cc_emails = [e.strip() for e in cc_str.split(",") if e.strip()]
+    # Owner email (from REPORT_RECIPIENTS, first entry, or sender)
+    owner_email = env_emails[0] if env_emails else os.environ.get("D2C_SENDER_EMAIL", "suno7608@gmail.com")
+    
+    logger.info(f"Final recipients: {len(all_recipients)} (env={len(env_emails)}, sheet={len(sheet_emails)})")
+    logger.info(f"Owner: {owner_email}, Bcc: {len(all_recipients)} addresses")
 
     # Find files
     if is_monthly:
@@ -402,11 +453,27 @@ def main():
     summary_html = extract_executive_summary(md_path) if md_path else ""
     html_content = build_email_html(date_key, summary_html, is_monthly, hub_url)
 
-    # Send
-    success = send_email(to_emails, cc_emails, subject, html_content, pdf_path)
+    # Send with Bcc (all recipients except owner)
+    bcc_recipients = [e for e in all_recipients if e != owner_email]
+    success = send_email(owner_email, bcc_recipients, subject, html_content, pdf_path)
 
     if success:
-        print(f"[d2c_email_sender] Email sent to {to_emails}")
+        # Record successful send
+        from datetime import datetime
+        marker_data = {
+            "date_key": date_key,
+            "timestamp": datetime.utcnow().isoformat() + "Z",
+            "recipient_count": len(all_recipients),
+            "is_monthly": is_monthly
+        }
+        try:
+            with open(send_marker, "w", encoding="utf-8") as f:
+                json.dump(marker_data, f, indent=2)
+            logger.info(f"Send marker created: {send_marker}")
+        except Exception as e:
+            logger.warning(f"Failed to create send marker: {e}")
+        
+        print(f"[d2c_email_sender] Email sent to {len(all_recipients)} recipients via Bcc")
         return 0
 
     logger.error("Email sending failed")
