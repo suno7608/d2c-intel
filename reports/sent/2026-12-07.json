@@ -1,0 +1,7 @@
+{
+  "date_key": "2026-12-07",
+  "timestamp": "2026-12-06T21:09:00Z",
+  "recipient_count": 46,
+  "is_monthly": false,
+  "note": "Backfilled manually - report was already sent to subscribers by run https://github.com/suno7608/d2c-intel/actions/runs/47698798567 (started 2026-12-07 ~06:09 KST). 46 sheet recipients attempted, 3 bounced (lge.com addresses now in blocklist)."
+}
