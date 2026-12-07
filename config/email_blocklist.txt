@@ -1,0 +1,8 @@
+# Email Blocklist
+# Addresses that have bounced or should not receive reports
+# One email per line, case-insensitive
+
+# Bounced lge.com addresses from run 47698798567
+yuh.h.hwang@lge.com
+liz.park@lge.com
+jing.liang@lge.com
